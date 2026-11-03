@@ -132,6 +132,7 @@ function checkBronzeCompleteness(
   kind: string,
   manifest: {
     routing?: { examples?: string[] };
+    contributes?: Record<string, unknown>;
     permissions?: string[];
     data_sources?: unknown[];
     offline?: string;
@@ -139,7 +140,10 @@ function checkBronzeCompleteness(
   },
 ): string[] {
   const errors: string[] = [];
-  if (ROUTED_KINDS.has(kind) && (manifest.routing?.examples?.length ?? 0) < 5) {
+  // A writing format (WRITING-FORMATS-01 in getmaipai/home) is chosen by the model through one tool, by name and
+  // description, never by phrase matching, so the routing-examples bar does not apply to it.
+  const isWritingFormat = kind === "skill" && manifest.contributes?.writing_format === true;
+  if (ROUTED_KINDS.has(kind) && !isWritingFormat && (manifest.routing?.examples?.length ?? 0) < 5) {
     errors.push("routing.examples needs 5 or more entries (docs/PACKAGES.md's bronze bar)");
   }
   const declaresNet = (manifest.permissions ?? []).some((p) => p.startsWith("net:"));

@@ -89,6 +89,13 @@ describe("lintPackage", () => {
     expect(result.errors.some((e) => e.includes("5 or more"))).toBe(true);
   });
 
+  test("a writing-format skill needs no routing examples, an ordinary skill still does", () => {
+    writeValidBronzePackage({ kind: "skill", contributes: { writing_format: true }, routing: undefined });
+    expect(lintPackage(dir).errors.some((e) => e.includes("5 or more"))).toBe(false);
+    writeValidBronzePackage({ kind: "skill", routing: { examples: ["one"] } });
+    expect(lintPackage(dir).errors.some((e) => e.includes("5 or more"))).toBe(true);
+  });
+
   test("a net: permission with no data_sources row fails", () => {
     writeValidBronzePackage({ permissions: ["net:api.example.com"], data_sources: [] });
     const result = lintPackage(dir);
