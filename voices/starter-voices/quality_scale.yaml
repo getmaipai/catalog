@@ -1,0 +1,30 @@
+package: starter-voices
+scale: bronze
+bronze:
+  tests_green:
+    met: true
+    note: smoke fixture passes; the Stack pack test (backend/src/speech/starterVoices.test.ts) covers the slots and the gate
+  routing_examples:
+    met: true
+    note: not applicable to a voice package, which is picked, never routed to
+  privacy_row_per_data_source:
+    met: true
+    note: no data sources; the voices are files on this computer
+  offline_behavior_stated:
+    met: true
+    note: "offline: full"
+  smoke_test:
+    met: true
+    note: tests/smoke.json
+  readme_and_changelog:
+    met: true
+  lint_clean:
+    met: true
+silver:
+  diagnostics_and_reauth:
+    met: false
+    note: no auth to diagnose
+gold:
+  real_service_verified:
+    met: false
+    note: waits for the listening check of each voice

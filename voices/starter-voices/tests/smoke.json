@@ -1,0 +1,6 @@
+{
+  "description": "A voice package has no recipe; the smoke only checks the manifest loads.",
+  "inputs": {},
+  "host_setup": {},
+  "expected": { "reply": { "text": "", "speech": "" }, "actions": [], "scheduled_jobs": [], "home_calls": [] }
+}
