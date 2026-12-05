@@ -1,5 +1,6 @@
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import { voiceCheck } from "./voices";
 
 export const ACCEPTED_LICENCES: ReadonlySet<string> = new Set([
   "AGPL-3.0",
@@ -46,5 +47,6 @@ export function licenceCheck(dir: string): { ok: boolean; errors: string[] } {
   } else if (!license.startsWith("AGPL-3.0") && !["LICENSE", "LICENSE.md", "LICENSE.txt", "LICENCE", "LICENCE.md", "LICENCE.txt", "COPYING"].some((name) => existsSync(join(dir, name)))) {
     errors.push(`${license} package needs its LICENSE file beside manifest.json`);
   }
+  errors.push(...voiceCheck(dir).errors);
   return { ok: errors.length === 0, errors };
 }
