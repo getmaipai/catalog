@@ -4,7 +4,7 @@
   "kind": "voice",
   "category": "Media",
   "display": "Starter voices",
-  "description": "Ten plain-labeled English voices to pick from, none made from a real person's name.",
+  "description": "Eleven plain-labeled English voices to pick from: Standard plus ten VoxCPM2 clones of VCTK studio recordings (CC-BY-4.0, University of Edinburgh).",
   "author": "MaiPai",
   "license": "AGPL-3.0",
   "homepage": "https://github.com/getmaipai/home",
