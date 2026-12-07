@@ -30,6 +30,9 @@ export interface EntryRow {
   clip: { address: string; media_type: string; duration_seconds: number; bytes: number }; render: { kind: "clip" };
 }
 
+/** The id part of a clip stem: the shared spec allows only a-z, 0-9, dot, underscore and dash, so anything else (an apostrophe in a reader's name) is dropped. The clip file keeps its real name. */
+export const idPartOf = (stem: string): string => stem.toLowerCase().replace(/[^a-z0-9_.-]/g, "");
+
 export const stemOf = (file: string, d: Pick<SourceDescriptor, "clips">): string => file.replace(new RegExp(d.clips.strip_suffix), "");
 
 /** Reads the label table: one row per file with the accent text, however many files share a row. */
@@ -123,7 +126,7 @@ export function buildEntries(d: SourceDescriptor, labelRows: { fn: string; accen
     const n = (counts.get(base) ?? 0) + 1;
     counts.set(base, n);
     const entry: EntryRow = {
-      id: `${d.id}/${stem}`, name: n === 1 ? base : `${base} ${n}`,
+      id: `${d.id}/${idPartOf(stem)}`, name: n === 1 ? base : `${base} ${n}`,
       detail: `${capital(gender === "neutral" ? "voice" : gender)}, ${verified && group ? group.country_name : "accent unverified"}`,
       gender, language: d.language, language_name: d.language_name,
       country: group ? group.country : null, country_name: group ? group.country_name : null,

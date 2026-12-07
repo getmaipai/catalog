@@ -49,6 +49,13 @@ describe("voice library build (VOICES-10)", () => {
     expect(entries[0]!.recommended).toBe(true);
     expect(entries[1]!.recommended).toBeUndefined();
   });
+  test("a clip stem with an apostrophe gets a valid id and keeps its real file name", () => {
+    const entries = buildEntries(descriptor, [], { "reader_o'one": measure({}) });
+    expect(entries[0]!.id).toBe(`${descriptor.id}/reader_oone`);
+    expect(entries[0]!.id).toMatch(/^[a-z0-9][a-z0-9_.-]{0,40}\/[a-z0-9][a-z0-9_.-]{0,80}$/);
+    expect(entries[0]!.source.speaker_id).toBe("reader_o'one");
+    expect(entries[0]!.clip.address).toBe("clips/reader_o'one.flac");
+  });
   test("a name is built from tone, accent and gender only", () => {
     expect(friendlyName({ tones: ["bright"], accentShort: "UK", gender: "man" })).toBe("Bright - UK man");
     expect(friendlyName({ tones: [], accentShort: null, gender: "neutral" })).toBe("Plain - voice");
@@ -88,11 +95,12 @@ describe("the shipped voice-library package", () => {
       mkdirSync(join(dir, "clips"));
       writeFileSync(join(dir, "clips", "a.flac"), "x");
       const row = (id: string, name: string, address: string, speaker = "some_reader") => ({ id, name, licence: "CC0-1.0", attribution: "x", source: { speaker_id: speaker }, accent: { verified: true }, tone_tags: ["warm"], clip: { address, bytes: 1 } });
-      writeFileSync(join(dir, "voices.json"), JSON.stringify({ voices: [row("s/a", "Warm - US woman", "clips/a.flac"), row("s/b", "warm - us woman", "clips/a.flac"), row("s/c", "Reader - US woman", "clips/a.flac"), row("s/d", "Calm - US man", "clips/none.flac")] }));
+      writeFileSync(join(dir, "voices.json"), JSON.stringify({ voices: [row("s/a", "Warm - US woman", "clips/a.flac"), row("s/b", "warm - us woman", "clips/a.flac"), row("s/c", "Reader - US woman", "clips/a.flac"), row("s/d", "Calm - US man", "clips/none.flac"), row("s/o'e", "Soft - US man", "clips/a.flac")] }));
       const errors = voiceCheck(dir).errors.join("\n");
       expect(errors).toContain("used twice");
       expect(errors).toContain("repeats a part of the speaker id");
       expect(errors).toContain("not a file inside the package");
+      expect(errors).toContain("the hub will not list it");
     } finally { rmSync(dir, { recursive: true, force: true }); }
   });
 });

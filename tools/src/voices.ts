@@ -28,6 +28,8 @@ function libraryRowErrors(dir: string, rows: VoiceRow[]): string[] {
         if (new RegExp(`\\b${token}\\b`, "i").test(name)) errors.push(`voice ${id}: the name "${name}" repeats a part of the speaker id; a name never points at a person`);
       }
     }
+    // The hub lists a row only when its id fits the shared spec (VoiceLibraryEntry.id); a row that does not would be dropped there without a word.
+    if (!/^[a-z0-9][a-z0-9_.-]{0,40}\/[a-z0-9][a-z0-9_.-]{0,80}$/.test(id)) errors.push(`voice ${id}: the id must be <source>/<name> using only a-z, 0-9, dot, underscore and dash, or the hub will not list it`);
     const address = typeof row.clip.address === "string" ? row.clip.address : "";
     const inside = address !== "" && !isAbsolute(address) && !normalize(address).startsWith("..");
     const file = inside ? join(dir, address) : "";
