@@ -1,0 +1,25 @@
+{
+  "id": "voice-zero",
+  "corpus": "Voice-Zero, volunteer readers from LibriVox",
+  "origin": "https://github.com/OwenTyme/voice-zero",
+  "origin_commit": "490cfbee850a6d409076f477c766f567000a79b6",
+  "licence": "CC0-1.0",
+  "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+  "language": "en",
+  "language_name": "English",
+  "clips": { "dir": "voices", "media_type": "audio/flac", "strip_suffix": "(\\.flac)+$" },
+  "labels": {
+    "parser": "markdown-table",
+    "file": "voices/README.md",
+    "columns": { "file": "File Name", "accent": "Accent" },
+    "multi_file_separator": "<br/>",
+    "match_cutoff": 0.85,
+    "inherit_by_stem_prefix": true
+  },
+  "accent_groups": [
+    { "group": "us", "label": "American", "short": "US", "country": "US", "country_name": "United States", "label_pattern": "^(american|america|canadian)" },
+    { "group": "british", "label": "British", "short": "UK", "country": "GB", "country_name": "United Kingdom", "label_pattern": "^(english|scottish|irish|welsh)", "exclude_pattern": "mother tongue" }
+  ],
+  "accent_check": { "min_group_prob": 0.6 },
+  "recommended": ["jolie_odell", "bill_mosley", "ruth_golding", "simon_evers"]
+}

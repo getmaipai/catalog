@@ -1,0 +1,3179 @@
+{
+ "a_janelle_risa": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 238902,
+  "duration_s": 7.616,
+  "file": "a_janelle_risa.flac",
+  "gender": "female",
+  "mean_rms_db": -31.29,
+  "median_f0_hz": 234.3,
+  "rate_onsets_per_s": 6.3,
+  "sha256": "a23123fd71b128d7baf945d730c3540afb3e07072a9f58159d87ce959055d0ae",
+  "spectral_centroid_hz": 1213.2,
+  "tone_tags": [
+   "bright",
+   "lively"
+  ]
+ },
+ "alan_davis_drake": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 227727,
+  "duration_s": 7.063,
+  "file": "alan_davis_drake.flac",
+  "gender": "male",
+  "mean_rms_db": -28.12,
+  "median_f0_hz": 115.8,
+  "rate_onsets_per_s": 6.51,
+  "sha256": "7f7c5358f7f38700bdaf6f640e03fae44962fcb6f5c7f8b5d439eb34b219d8d8",
+  "spectral_centroid_hz": 1356.6,
+  "tone_tags": [
+   "lively"
+  ]
+ },
+ "alan_davis_drake2": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 223001,
+  "duration_s": 6.687,
+  "file": "alan_davis_drake2.flac",
+  "gender": "male",
+  "mean_rms_db": -30.04,
+  "median_f0_hz": 110.6,
+  "rate_onsets_per_s": 6.73,
+  "sha256": "002b19f8f40a0e9b84e6e51a1977b3c9cd51a92c8ef8f889b89340ec8a9c18ac",
+  "spectral_centroid_hz": 1536.3,
+  "tone_tags": [
+   "lively"
+  ]
+ },
+ "alana_jordan": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 305301,
+  "duration_s": 8.36,
+  "file": "alana_jordan.flac",
+  "gender": "female",
+  "mean_rms_db": -27.73,
+  "median_f0_hz": 182.8,
+  "rate_onsets_per_s": 5.62,
+  "sha256": "6f4e1266cc39c2b426894bdfcddac5c23a9086b4dcd8fb06320fe3865009538e",
+  "spectral_centroid_hz": 1796.4,
+  "tone_tags": [
+   "deep",
+   "clear"
+  ]
+ },
+ "alec_daitsman": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 280097,
+  "duration_s": 8.684,
+  "file": "alec_daitsman.flac",
+  "gender": "male",
+  "mean_rms_db": -25.12,
+  "median_f0_hz": 117.8,
+  "rate_onsets_per_s": 5.76,
+  "sha256": "0e5457b456a465a9957f1c23a2f9724327bb646b347841631ad03bba957c1630",
+  "spectral_centroid_hz": 1140.1,
+  "tone_tags": [
+   "warm"
+  ]
+ },
+ "alexander_hatton": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 327555,
+  "duration_s": 9.52,
+  "file": "alexander_hatton.flac",
+  "gender": "male",
+  "mean_rms_db": -22.94,
+  "median_f0_hz": 117.8,
+  "rate_onsets_per_s": 5.25,
+  "sha256": "58c55b2081d4167cffa8d907c7943b0477c6f74ff90865ba6d344b956f13d0d1",
+  "spectral_centroid_hz": 1180.3,
+  "tone_tags": [
+   "warm"
+  ]
+ },
+ "amy_koenig": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 206638,
+  "duration_s": 6.4,
+  "file": "amy_koenig.flac",
+  "gender": "female",
+  "mean_rms_db": -28.71,
+  "median_f0_hz": 169.6,
+  "rate_onsets_per_s": 5.16,
+  "sha256": "36f737fe8b171059cf073e77c89dc9fc95673fcc38219f32ac8373c727877ea9",
+  "spectral_centroid_hz": 1395.3,
+  "tone_tags": [
+   "deep",
+   "warm",
+   "calm"
+  ]
+ },
+ "andi": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 230090,
+  "duration_s": 6.2,
+  "file": "andi.flac",
+  "gender": "female",
+  "mean_rms_db": -28.65,
+  "median_f0_hz": 246.8,
+  "rate_onsets_per_s": 6.94,
+  "sha256": "56bbf67824d537e0cc6f3e96b186a1810a4b4f5b957cc74295f74acb7037db06",
+  "spectral_centroid_hz": 1761.9,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "andy": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 0.9997,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 314631,
+  "duration_s": 8.998,
+  "file": "andy.flac",
+  "gender": "female",
+  "mean_rms_db": -29.48,
+  "median_f0_hz": 205.2,
+  "rate_onsets_per_s": 5.67,
+  "sha256": "2f19517de7b777a4b0d6816a1711a58026305d34e02d05c33effea889322524c",
+  "spectral_centroid_hz": 1578.9,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "anna_simon": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 0.7991,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 231947,
+  "duration_s": 6.613,
+  "file": "anna_simon.flac",
+  "gender": "female",
+  "mean_rms_db": -29.49,
+  "median_f0_hz": 193.7,
+  "rate_onsets_per_s": 7.26,
+  "sha256": "439a100a594a0c815e695a91ad32bd93f5fb1f9300a2a18822a88e3669fc7107",
+  "spectral_centroid_hz": 1431.3,
+  "tone_tags": [
+   "warm",
+   "lively"
+  ]
+ },
+ "anne_cheng": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 348159,
+  "duration_s": 10.2,
+  "file": "anne_cheng.flac",
+  "gender": "female",
+  "mean_rms_db": -28.22,
+  "median_f0_hz": 170.5,
+  "rate_onsets_per_s": 5.98,
+  "sha256": "0284f83bc095b8eca7199073ec5685f6945413dbf916250fa69642ef6f936c06",
+  "spectral_centroid_hz": 1403.5,
+  "tone_tags": [
+   "deep",
+   "warm"
+  ]
+ },
+ "annie_coleman_rothenberg": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 345590,
+  "duration_s": 10.0,
+  "file": "annie_coleman_rothenberg.flac",
+  "gender": "female",
+  "mean_rms_db": -28.01,
+  "median_f0_hz": 229.0,
+  "rate_onsets_per_s": 5.9,
+  "sha256": "95e67f3940a6dcc67bb3b3eb687ed797dd0bbad3577ca48670621a579f0af0d0",
+  "spectral_centroid_hz": 1614.1,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "annise": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 0.8594,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 226051,
+  "duration_s": 6.353,
+  "file": "annise.flac",
+  "gender": "female",
+  "mean_rms_db": -29.78,
+  "median_f0_hz": 178.1,
+  "rate_onsets_per_s": 7.24,
+  "sha256": "0171b51631190a11e973aa561316b1deca3fc3c5a1578e12da9b4238f04b5bc6",
+  "spectral_centroid_hz": 1569.1,
+  "tone_tags": [
+   "deep",
+   "warm",
+   "lively"
+  ]
+ },
+ "bellona_times": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 229985,
+  "duration_s": 7.154,
+  "file": "bellona_times.flac",
+  "gender": "male",
+  "mean_rms_db": -32.6,
+  "median_f0_hz": 117.8,
+  "rate_onsets_per_s": 6.99,
+  "sha256": "f957fcb5328b61694054062de3be8e7307eb8c4a6cec9cc8269f3313ec20968a",
+  "spectral_centroid_hz": 1583.5,
+  "tone_tags": [
+   "bright",
+   "lively"
+  ]
+ },
+ "ben_gr": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 212254,
+  "duration_s": 5.706,
+  "file": "ben_gr.flac",
+  "gender": "male",
+  "mean_rms_db": -26.16,
+  "median_f0_hz": 81.4,
+  "rate_onsets_per_s": 8.06,
+  "sha256": "98ccb73fb694a81e1ad51ad7e9e6d724bf597ae93bfe2562d49e9a63274e34de",
+  "spectral_centroid_hz": 1644.0,
+  "tone_tags": [
+   "deep",
+   "clear"
+  ]
+ },
+ "ben_tucker": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 221762,
+  "duration_s": 7.419,
+  "file": "ben_tucker.flac",
+  "gender": "male",
+  "mean_rms_db": -34.4,
+  "median_f0_hz": 100.2,
+  "rate_onsets_per_s": 5.39,
+  "sha256": "32a1bc1f841c5b22894db0d299da2f04bab9e3693c18b0396e646358c1a99437",
+  "spectral_centroid_hz": 1518.3,
+  "tone_tags": [
+   "deep",
+   "calm"
+  ]
+ },
+ "bev_j_stevens": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "canada"
+  },
+  "bytes": 296399,
+  "duration_s": 8.88,
+  "file": "bev_j_stevens.flac",
+  "gender": "female",
+  "mean_rms_db": -28.22,
+  "median_f0_hz": 191.4,
+  "rate_onsets_per_s": 6.42,
+  "sha256": "0424df3c7be47828c205a4f5a6912bf6bfa250b6f1c347d23dfecfa57f8f7631",
+  "spectral_centroid_hz": 1418.3,
+  "tone_tags": [
+   "warm"
+  ]
+ },
+ "bill_boerst": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 329846,
+  "duration_s": 10.832,
+  "file": "bill_boerst.flac",
+  "gender": "male",
+  "mean_rms_db": -28.42,
+  "median_f0_hz": 127.8,
+  "rate_onsets_per_s": 4.8,
+  "sha256": "2887c184ac0db827ee80ec6731a954d4f02eb5c1be7c181e1d5f30d6e3bde37b",
+  "spectral_centroid_hz": 1292.4,
+  "tone_tags": [
+   "warm",
+   "lively"
+  ]
+ },
+ "bill_mosley": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 323360,
+  "duration_s": 11.63,
+  "file": "bill_mosley.flac",
+  "gender": "male",
+  "mean_rms_db": -31.15,
+  "median_f0_hz": 122.7,
+  "rate_onsets_per_s": 4.99,
+  "sha256": "a22022d9235aefaef0006a8c60c33a2f262c7a4e703069529a9b19444237697f",
+  "spectral_centroid_hz": 1391.4,
+  "tone_tags": [
+   "calm"
+  ]
+ },
+ "brett_condron": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "canada"
+  },
+  "bytes": 249322,
+  "duration_s": 7.92,
+  "file": "brett_condron.flac",
+  "gender": "male",
+  "mean_rms_db": -30.05,
+  "median_f0_hz": 119.9,
+  "rate_onsets_per_s": 5.3,
+  "sha256": "666264f5a82252b13d12ddbfa4384f1ed2735ebd69738fb3dbab5fdb8249ecef",
+  "spectral_centroid_hz": 1598.4,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "bridget_gaige": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 232353,
+  "duration_s": 6.569,
+  "file": "bridget_gaige.flac",
+  "gender": "female",
+  "mean_rms_db": -33.19,
+  "median_f0_hz": 222.5,
+  "rate_onsets_per_s": 7.0,
+  "sha256": "b8cacd21bb8ba194864f1b751a440d2f9469365fe94555785234596e1a98a5a7",
+  "spectral_centroid_hz": 2439.0,
+  "tone_tags": [
+   "bright",
+   "lively"
+  ]
+ },
+ "browneyedgirl32382": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 390175,
+  "duration_s": 10.379,
+  "file": "browneyedgirl32382.flac",
+  "gender": "female",
+  "mean_rms_db": -26.4,
+  "median_f0_hz": 183.8,
+  "rate_onsets_per_s": 5.4,
+  "sha256": "6618f640c8c8b6af439860f03f7bcad14105bb2a7a5ed956aba0a99c1abdc954",
+  "spectral_centroid_hz": 1461.9,
+  "tone_tags": [
+   "warm"
+  ]
+ },
+ "caden_vaughn_clegg": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 0.9999,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 209298,
+  "duration_s": 6.827,
+  "file": "caden_vaughn_clegg.flac",
+  "gender": "male",
+  "mean_rms_db": -30.55,
+  "median_f0_hz": 102.6,
+  "rate_onsets_per_s": 6.59,
+  "sha256": "934ed5d975a89c114a716a0bb03b145b6bdab7e7182b6c523a1277e12017450d",
+  "spectral_centroid_hz": 1191.4,
+  "tone_tags": [
+   "warm",
+   "lively"
+  ]
+ },
+ "caden_vaughn_clegg-gravel": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 0.9714,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "wales"
+  },
+  "bytes": 262223,
+  "duration_s": 7.361,
+  "file": "caden_vaughn_clegg-gravel.flac",
+  "gender": "male",
+  "mean_rms_db": -35.24,
+  "median_f0_hz": 102.0,
+  "rate_onsets_per_s": 6.25,
+  "sha256": "8db7ba8023490899467e3d3cede6177baf0b4e9c2e3f37de1ce668a4c3ad6470",
+  "spectral_centroid_hz": 1952.0,
+  "tone_tags": [
+   "deep",
+   "lively"
+  ]
+ },
+ "caprisha_page": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 384792,
+  "duration_s": 12.368,
+  "file": "caprisha_page.flac",
+  "gender": "female",
+  "mean_rms_db": -31.76,
+  "median_f0_hz": 230.3,
+  "rate_onsets_per_s": 4.61,
+  "sha256": "69f7245c0c68e0b4103e4696a6b224c833152da5cafb4f9b1259000fc0915dce",
+  "spectral_centroid_hz": 1897.9,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "caro_davy": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 272577,
+  "duration_s": 8.429,
+  "file": "caro_davy.flac",
+  "gender": "female",
+  "mean_rms_db": -27.48,
+  "median_f0_hz": 161.9,
+  "rate_onsets_per_s": 6.41,
+  "sha256": "4979d0f4f5ee83e7000c8f3a0042e8b5e700bf868c80afebe5b0785938ce59ee",
+  "spectral_centroid_hz": 1593.2,
+  "tone_tags": [
+   "deep",
+   "lively"
+  ]
+ },
+ "carrie_mae_streb": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 320769,
+  "duration_s": 8.707,
+  "file": "carrie_mae_streb.flac",
+  "gender": "female",
+  "mean_rms_db": -25.27,
+  "median_f0_hz": 219.9,
+  "rate_onsets_per_s": 6.78,
+  "sha256": "370ab1c2ea87482a1e88097dbc73ffd3e1cbf6f7fdd24ac2e54c78ee42dcdf05",
+  "spectral_centroid_hz": 1564.4,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "christine_blachford": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 315179,
+  "duration_s": 9.2,
+  "file": "christine_blachford.flac",
+  "gender": "female",
+  "mean_rms_db": -28.01,
+  "median_f0_hz": 194.8,
+  "rate_onsets_per_s": 4.78,
+  "sha256": "ba8c7759c183bcb32725bc1248d8c08703837930ea2b890f5233e1c38ce709ab",
+  "spectral_centroid_hz": 1744.7,
+  "tone_tags": [
+   "bright",
+   "clear"
+  ]
+ },
+ "claudia_salto": {
+  "accent_check": {
+   "group": "other",
+   "group_prob": 0.9637,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "malaysia"
+  },
+  "bytes": 535975,
+  "duration_s": 14.972,
+  "file": "claudia_salto.flac",
+  "gender": "female",
+  "mean_rms_db": -31.64,
+  "median_f0_hz": 173.5,
+  "rate_onsets_per_s": 5.28,
+  "sha256": "2f1edefde0794e43e6570b17ee4638922e7bce1307cfbd1d554c37078f7d70b9",
+  "spectral_centroid_hz": 2076.4,
+  "tone_tags": [
+   "deep"
+  ]
+ },
+ "clayton_j_smith": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 317823,
+  "duration_s": 10.08,
+  "file": "clayton_j_smith.flac",
+  "gender": "male",
+  "mean_rms_db": -27.88,
+  "median_f0_hz": 129.3,
+  "rate_onsets_per_s": 6.35,
+  "sha256": "993f4aea2dad23c0969e3a85088f7aa1df463ed74413ed68e2e4e6563c2bb7fd",
+  "spectral_centroid_hz": 1318.9,
+  "tone_tags": [
+   "bright",
+   "lively"
+  ]
+ },
+ "cori_samuel": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 298443,
+  "duration_s": 8.882,
+  "file": "cori_samuel.flac",
+  "gender": "female",
+  "mean_rms_db": -27.04,
+  "median_f0_hz": 213.6,
+  "rate_onsets_per_s": 6.08,
+  "sha256": "1ba913483ff8ed16de6c07738e8d6be7bc7eb14806cde2fdc203dc7d0eee7bda",
+  "spectral_centroid_hz": 1583.3,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "dan_mason": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 278830,
+  "duration_s": 8.76,
+  "file": "dan_mason.flac",
+  "gender": "male",
+  "mean_rms_db": -28.88,
+  "median_f0_hz": 91.4,
+  "rate_onsets_per_s": 4.91,
+  "sha256": "9f91afd198fe311cb5a3409d950b709dce917447b09faf59b45bc45483e7177e",
+  "spectral_centroid_hz": 1088.2,
+  "tone_tags": [
+   "deep",
+   "warm"
+  ]
+ },
+ "dave_chase": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 368020,
+  "duration_s": 9.84,
+  "file": "dave_chase.flac",
+  "gender": "male",
+  "mean_rms_db": -22.04,
+  "median_f0_hz": 97.4,
+  "rate_onsets_per_s": 4.57,
+  "sha256": "28b0b3b4c5fa83b1dfc1724e86bc773a22d753fb864be40fd7ac04024c534e03",
+  "spectral_centroid_hz": 1216.1,
+  "tone_tags": [
+   "deep",
+   "warm"
+  ]
+ },
+ "david_clark": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 255192,
+  "duration_s": 8.87,
+  "file": "david_clark.flac",
+  "gender": "male",
+  "mean_rms_db": -30.65,
+  "median_f0_hz": 94.1,
+  "rate_onsets_per_s": 4.96,
+  "sha256": "dd1f63df431d0bcfe42278dac92c883410b42d40a1ce7c0fcfb3dff30ebf706b",
+  "spectral_centroid_hz": 1276.5,
+  "tone_tags": [
+   "deep",
+   "warm",
+   "lively"
+  ]
+ },
+ "david_cole": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 239896,
+  "duration_s": 7.19,
+  "file": "david_cole.flac",
+  "gender": "male",
+  "mean_rms_db": -31.41,
+  "median_f0_hz": 151.9,
+  "rate_onsets_per_s": 7.37,
+  "sha256": "f42b7b1f36858196b266de6fc5a75a1890e984cdbcd8b07ec3f0222643a2c15e",
+  "spectral_centroid_hz": 1477.1,
+  "tone_tags": [
+   "bright",
+   "lively"
+  ]
+ },
+ "david_jaquay": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 257237,
+  "duration_s": 8.0,
+  "file": "david_jaquay.flac",
+  "gender": "male",
+  "mean_rms_db": -26.98,
+  "median_f0_hz": 105.0,
+  "rate_onsets_per_s": 6.12,
+  "sha256": "ae9d999b47522ba911218e70a25bf763ca0dad12f7c56fa2263560f91895c7f0",
+  "spectral_centroid_hz": 1080.8,
+  "tone_tags": [
+   "warm"
+  ]
+ },
+ "david_jaquay-english": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "wales"
+  },
+  "bytes": 255713,
+  "duration_s": 8.12,
+  "file": "david_jaquay-english.flac",
+  "gender": "male",
+  "mean_rms_db": -27.86,
+  "median_f0_hz": 116.5,
+  "rate_onsets_per_s": 5.91,
+  "sha256": "4b1d76897a306524f60a789cf6608a4cef4d46b82cfd431a06fcc7c4ecc45a4d",
+  "spectral_centroid_hz": 1162.6,
+  "tone_tags": [
+   "warm",
+   "lively"
+  ]
+ },
+ "david_wales": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 273808,
+  "duration_s": 8.963,
+  "file": "david_wales.flac",
+  "gender": "male",
+  "mean_rms_db": -29.57,
+  "median_f0_hz": 88.3,
+  "rate_onsets_per_s": 7.25,
+  "sha256": "99c50ef8f75b0602387bddee2e11368440efac339675728b9dd5f583533fc258",
+  "spectral_centroid_hz": 1035.8,
+  "tone_tags": [
+   "deep",
+   "warm"
+  ]
+ },
+ "deanna_bovee": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 282135,
+  "duration_s": 8.64,
+  "file": "deanna_bovee.flac",
+  "gender": "female",
+  "mean_rms_db": -29.71,
+  "median_f0_hz": 169.6,
+  "rate_onsets_per_s": 6.71,
+  "sha256": "89bde5f0f24e7d13c6d8443c8f5aafadc800cc3f3213edeaaae1b5e94ad935eb",
+  "spectral_centroid_hz": 1570.2,
+  "tone_tags": [
+   "deep",
+   "lively"
+  ]
+ },
+ "delibab": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 0.9977,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 211150,
+  "duration_s": 7.052,
+  "file": "delibab.flac",
+  "gender": "male",
+  "mean_rms_db": -29.35,
+  "median_f0_hz": 145.1,
+  "rate_onsets_per_s": 6.52,
+  "sha256": "f0a835fef7d15657fa21cba9052165aef98f0045ec051d6e8fea4e1f63992455",
+  "spectral_centroid_hz": 1546.0,
+  "tone_tags": [
+   "bright",
+   "lively"
+  ]
+ },
+ "devorah_allen": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 314884,
+  "duration_s": 8.916,
+  "file": "devorah_allen.flac",
+  "gender": "female",
+  "mean_rms_db": -26.81,
+  "median_f0_hz": 212.4,
+  "rate_onsets_per_s": 5.83,
+  "sha256": "cc23ce7ba4cbd3b45eeeb72c5d92ae91d8b22814b82e4c45351969c0c05b9046",
+  "spectral_centroid_hz": 1635.8,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "diana_majlinger": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 0.8279,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 233400,
+  "duration_s": 6.8,
+  "file": "diana_majlinger.flac",
+  "gender": "female",
+  "mean_rms_db": -30.19,
+  "median_f0_hz": 181.7,
+  "rate_onsets_per_s": 7.5,
+  "sha256": "a02ab97613c6c6e7068f2b7ba2b565b4d0bef3ce8c9062feb35edc64f993de3a",
+  "spectral_centroid_hz": 1957.6,
+  "tone_tags": [
+   "deep",
+   "lively"
+  ]
+ },
+ "diana_majlinger2": {
+  "accent_check": {
+   "group": "other",
+   "group_prob": 0.4852,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "african"
+  },
+  "bytes": 358262,
+  "duration_s": 10.76,
+  "file": "diana_majlinger2.flac",
+  "gender": "female",
+  "mean_rms_db": -29.25,
+  "median_f0_hz": 192.5,
+  "rate_onsets_per_s": 5.39,
+  "sha256": "f446a6144243dbaa6e857b635f2e6a338cc36fee246f25e78c482e0416219de5",
+  "spectral_centroid_hz": 1952.9,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "donald_malone": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 401920,
+  "duration_s": 11.64,
+  "file": "donald_malone.flac",
+  "gender": "male",
+  "mean_rms_db": -29.45,
+  "median_f0_hz": 78.6,
+  "rate_onsets_per_s": 5.93,
+  "sha256": "e9a0cdd84f4219d0198936d8b2aeb0853038d4413b8b44033cfa455245eca528",
+  "spectral_centroid_hz": 1388.0,
+  "tone_tags": [
+   "deep"
+  ]
+ },
+ "douglas_harlon": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 316331,
+  "duration_s": 9.2,
+  "file": "douglas_harlon.flac",
+  "gender": "male",
+  "mean_rms_db": -26.89,
+  "median_f0_hz": 122.7,
+  "rate_onsets_per_s": 6.3,
+  "sha256": "3a7d02340568dc98bf1f40f572bcbf4aa497ebbd04620bda277c7a7b9884b01a",
+  "spectral_centroid_hz": 1240.8,
+  "tone_tags": [
+   "warm",
+   "calm"
+  ]
+ },
+ "dullstar": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 249480,
+  "duration_s": 7.755,
+  "file": "dullstar.flac",
+  "gender": "male",
+  "mean_rms_db": -31.66,
+  "median_f0_hz": 143.4,
+  "rate_onsets_per_s": 7.22,
+  "sha256": "d99208bacc6ea870c7c8eb35ff2f573459abd5d995b45691e994a61d7d866680",
+  "spectral_centroid_hz": 1483.9,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "dvoice": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 300727,
+  "duration_s": 9.4,
+  "file": "dvoice.flac",
+  "gender": "male",
+  "mean_rms_db": -28.67,
+  "median_f0_hz": 131.9,
+  "rate_onsets_per_s": 5.43,
+  "sha256": "26a5d7a2d46c9553af97adc52bf57a91318721ae5f40c037015f67739a96107e",
+  "spectral_centroid_hz": 1655.5,
+  "tone_tags": [
+   "bright",
+   "calm"
+  ]
+ },
+ "elli": {
+  "accent_check": {
+   "group": "other",
+   "group_prob": 0.9972,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "african"
+  },
+  "bytes": 226296,
+  "duration_s": 6.54,
+  "file": "elli.flac",
+  "gender": "female",
+  "mean_rms_db": -30.84,
+  "median_f0_hz": 273.1,
+  "rate_onsets_per_s": 8.1,
+  "sha256": "b13fda7ef9254303466a74aee51a54529d77d48eabe04388a78bd563e5164cd0",
+  "spectral_centroid_hz": 1831.4,
+  "tone_tags": [
+   "bright",
+   "lively"
+  ]
+ },
+ "emily_anderson": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 301206,
+  "duration_s": 9.509,
+  "file": "emily_anderson.flac",
+  "gender": "female",
+  "mean_rms_db": -28.33,
+  "median_f0_hz": 227.7,
+  "rate_onsets_per_s": 5.26,
+  "sha256": "5f79fcac38453c94d5cd402816edc53a916358d57a590b94cc1cc51832fb0374",
+  "spectral_centroid_hz": 1310.0,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "emily_cripps": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 300089,
+  "duration_s": 8.742,
+  "file": "emily_cripps.flac",
+  "gender": "female",
+  "mean_rms_db": -28.12,
+  "median_f0_hz": 179.6,
+  "rate_onsets_per_s": 6.29,
+  "sha256": "e792db71eddd3f011339a86f7677d2f8adb246f64451d815460bf788ec3bb891",
+  "spectral_centroid_hz": 1694.0,
+  "tone_tags": [
+   "deep",
+   "clear"
+  ]
+ },
+ "emily_cripps2": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 0.7336,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 288636,
+  "duration_s": 8.301,
+  "file": "emily_cripps2.flac",
+  "gender": "female",
+  "mean_rms_db": -29.48,
+  "median_f0_hz": 181.7,
+  "rate_onsets_per_s": 6.63,
+  "sha256": "5862e0b1772dae99aba53732b3a10abeff4720aa8ce94da7ca6b230f049ac4f5",
+  "spectral_centroid_hz": 1574.3,
+  "tone_tags": [
+   "deep",
+   "lively"
+  ]
+ },
+ "ernst_pattynama": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 247923,
+  "duration_s": 7.24,
+  "file": "ernst_pattynama.flac",
+  "gender": "male",
+  "mean_rms_db": -29.36,
+  "median_f0_hz": 137.3,
+  "rate_onsets_per_s": 6.91,
+  "sha256": "ac1ecf5e263c84a56405edd85d98351728d96ad2e8c9c3e670921cdeb92cddb7",
+  "spectral_centroid_hz": 1627.1,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "ernst_pattynama2": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 0.9999,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 388276,
+  "duration_s": 11.44,
+  "file": "ernst_pattynama2.flac",
+  "gender": "male",
+  "mean_rms_db": -33.71,
+  "median_f0_hz": 132.3,
+  "rate_onsets_per_s": 6.47,
+  "sha256": "b49741555e7910ab1f1059080a58bc4cff00a33740f06631ee1364cba1b9f2c7",
+  "spectral_centroid_hz": 1948.1,
+  "tone_tags": [
+   "bright",
+   "lively"
+  ]
+ },
+ "ezwa": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 0.9999,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 234249,
+  "duration_s": 7.291,
+  "file": "ezwa.flac",
+  "gender": "female",
+  "mean_rms_db": -32.09,
+  "median_f0_hz": 173.5,
+  "rate_onsets_per_s": 6.99,
+  "sha256": "8e9f54329f9b179d1b4f795197a272669789beacedebb5daee821b0058942b68",
+  "spectral_centroid_hz": 1569.1,
+  "tone_tags": [
+   "deep",
+   "warm"
+  ]
+ },
+ "george_fairchild": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 264080,
+  "duration_s": 8.76,
+  "file": "george_fairchild.flac",
+  "gender": "male",
+  "mean_rms_db": -26.8,
+  "median_f0_hz": 102.0,
+  "rate_onsets_per_s": 4.68,
+  "sha256": "6bac99ac2ae62d13f64c651daee0cbb615484ecfa88269f87fd7cb0f7052645e",
+  "spectral_centroid_hz": 1118.0,
+  "tone_tags": [
+   "deep",
+   "warm"
+  ]
+ },
+ "graeme_dunlop": {
+  "accent_check": {
+   "group": "other",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "newzealand"
+  },
+  "bytes": 232590,
+  "duration_s": 8.08,
+  "file": "graeme_dunlop.flac",
+  "gender": "male",
+  "mean_rms_db": -31.25,
+  "median_f0_hz": 108.1,
+  "rate_onsets_per_s": 5.32,
+  "sha256": "3993476820af17f503c45c5e976ad5722765cbaba365de56348e54ceb7858b5c",
+  "spectral_centroid_hz": 1631.1,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "greasyplastic-whisper": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 424405,
+  "duration_s": 13.429,
+  "file": "greasyplastic-whisper.flac",
+  "gender": "unknown",
+  "mean_rms_db": -33.28,
+  "median_f0_hz": null,
+  "rate_onsets_per_s": 4.02,
+  "sha256": "cfb1cccc19ef2789a88206fd46b4ed7148ba5600e7819e6a6a782f2844a3d1e4",
+  "spectral_centroid_hz": 2382.5,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "greg_giordano": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 374776,
+  "duration_s": 11.92,
+  "file": "greg_giordano.flac",
+  "gender": "male",
+  "mean_rms_db": -32.59,
+  "median_f0_hz": 117.8,
+  "rate_onsets_per_s": 5.54,
+  "sha256": "2db2191911635758c299aee246f770bfd14f7ab2a8be69e6d3100684445facb1",
+  "spectral_centroid_hz": 1706.8,
+  "tone_tags": [
+   "bright",
+   "lively"
+  ]
+ },
+ "greg_golding": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 298055,
+  "duration_s": 9.76,
+  "file": "greg_golding.flac",
+  "gender": "male",
+  "mean_rms_db": -28.71,
+  "median_f0_hz": 113.2,
+  "rate_onsets_per_s": 6.35,
+  "sha256": "d1de4777922d6c916d07c8711089763079c463c85fd9ccb51a0db320a4db4c4b",
+  "spectral_centroid_hz": 1131.4,
+  "tone_tags": [
+   "warm",
+   "lively"
+  ]
+ },
+ "ian_skillen": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 0.9648,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "scotland"
+  },
+  "bytes": 176158,
+  "duration_s": 6.316,
+  "file": "ian_skillen.flac",
+  "gender": "male",
+  "mean_rms_db": -34.49,
+  "median_f0_hz": 88.3,
+  "rate_onsets_per_s": 5.86,
+  "sha256": "a0f5709389a3cdf2105f594e2d4e6efbd145c1775cc6594b50a7ac5e50a1e2b7",
+  "spectral_centroid_hz": 1324.8,
+  "tone_tags": [
+   "deep"
+  ]
+ },
+ "j_m_smallheer": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 304615,
+  "duration_s": 9.4,
+  "file": "j_m_smallheer.flac",
+  "gender": "female",
+  "mean_rms_db": -30.34,
+  "median_f0_hz": 195.9,
+  "rate_onsets_per_s": 6.38,
+  "sha256": "dc0511899f69c6d24356ba56feb4e69f968d7677e67e53a8620b73cd98550e7c",
+  "spectral_centroid_hz": 1658.0,
+  "tone_tags": [
+   "lively"
+  ]
+ },
+ "j_rebecca_franklin": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 350325,
+  "duration_s": 10.08,
+  "file": "j_rebecca_franklin.flac",
+  "gender": "female",
+  "mean_rms_db": -26.54,
+  "median_f0_hz": 210.0,
+  "rate_onsets_per_s": 5.46,
+  "sha256": "c01d14ec3cf0816a49f1a6a93e5d79e9a04218b5e7b8305563665039104e9b77",
+  "spectral_centroid_hz": 1450.4,
+  "tone_tags": [
+   "bright",
+   "calm"
+  ]
+ },
+ "jared_hess": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "canada"
+  },
+  "bytes": 240919,
+  "duration_s": 7.8,
+  "file": "jared_hess.flac",
+  "gender": "male",
+  "mean_rms_db": -30.1,
+  "median_f0_hz": 91.7,
+  "rate_onsets_per_s": 5.26,
+  "sha256": "b2b13007fd804ffcf689797fa3bbeeb248754419f29dd5302af2cb3439aef8cc",
+  "spectral_centroid_hz": 1453.5,
+  "tone_tags": [
+   "deep"
+  ]
+ },
+ "jason_mayoff": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 364642,
+  "duration_s": 10.0,
+  "file": "jason_mayoff.flac",
+  "gender": "male",
+  "mean_rms_db": -27.98,
+  "median_f0_hz": 125.2,
+  "rate_onsets_per_s": 7.2,
+  "sha256": "a568b1576040cf110338c37e5ce5ff6e904e23e5283e6c8a8395948463079546",
+  "spectral_centroid_hz": 1318.1,
+  "tone_tags": [
+   "lively"
+  ]
+ },
+ "jason_mills": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 0.9959,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 277854,
+  "duration_s": 8.905,
+  "file": "jason_mills.flac",
+  "gender": "male",
+  "mean_rms_db": -34.92,
+  "median_f0_hz": 145.1,
+  "rate_onsets_per_s": 5.62,
+  "sha256": "1d36a65333a690ae6cfda5d3cdf03799f038693d7320aeb7f6b4041dfbc920eb",
+  "spectral_centroid_hz": 1750.1,
+  "tone_tags": [
+   "bright",
+   "lively"
+  ]
+ },
+ "jason_x": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 328907,
+  "duration_s": 9.8,
+  "file": "jason_x.flac",
+  "gender": "male",
+  "mean_rms_db": -30.17,
+  "median_f0_hz": 120.2,
+  "rate_onsets_per_s": 6.02,
+  "sha256": "b0b1ca457c0cce94805561e42462e5acf60b825e7be7850c14090b481b72f400",
+  "spectral_centroid_hz": 1582.7,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "jeanni_hall": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 271617,
+  "duration_s": 8.22,
+  "file": "jeanni_hall.flac",
+  "gender": "female",
+  "mean_rms_db": -28.12,
+  "median_f0_hz": 202.8,
+  "rate_onsets_per_s": 4.74,
+  "sha256": "ed7872a650d7b9edadafbf1c2f9459c21920ad0378c505b604826d4a1259e094",
+  "spectral_centroid_hz": 1531.1,
+  "tone_tags": [
+   "warm"
+  ]
+ },
+ "jessi": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 0.9983,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 287170,
+  "duration_s": 8.506,
+  "file": "jessi.flac",
+  "gender": "female",
+  "mean_rms_db": -25.43,
+  "median_f0_hz": 239.8,
+  "rate_onsets_per_s": 4.11,
+  "sha256": "85e583903ca83e90d8908b85a1344f6aaf82a70683ad6d482a5d177825d263a0",
+  "spectral_centroid_hz": 1309.8,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "jodi_krangle": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 316617,
+  "duration_s": 8.533,
+  "file": "jodi_krangle.flac",
+  "gender": "female",
+  "mean_rms_db": -27.49,
+  "median_f0_hz": 168.1,
+  "rate_onsets_per_s": 5.39,
+  "sha256": "dd4f40d3fe5b48cbb8a14bd85d173f73fe49bea144fea34718372f8a56ac72ea",
+  "spectral_centroid_hz": 1574.7,
+  "tone_tags": [
+   "deep"
+  ]
+ },
+ "jodi_krangle-expressive": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 345257,
+  "duration_s": 8.417,
+  "file": "jodi_krangle-expressive.flac",
+  "gender": "female",
+  "mean_rms_db": -25.83,
+  "median_f0_hz": 189.2,
+  "rate_onsets_per_s": 5.46,
+  "sha256": "a6895c9d3b65c9adbe8d1f1aa70d422ecf9d58dde2bbafd6927b8d3abba77b3c",
+  "spectral_centroid_hz": 1970.9,
+  "tone_tags": [
+   "bright",
+   "clear"
+  ]
+ },
+ "jodi_krangle2": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 309448,
+  "duration_s": 8.464,
+  "file": "jodi_krangle2.flac",
+  "gender": "female",
+  "mean_rms_db": -27.81,
+  "median_f0_hz": 166.7,
+  "rate_onsets_per_s": 6.5,
+  "sha256": "ab29fdd082cb8b00d23779ca5f18ffe7f9b7dccfd1748006530f5e0ea4f087fb",
+  "spectral_centroid_hz": 1573.0,
+  "tone_tags": [
+   "deep",
+   "lively"
+  ]
+ },
+ "jolie_odell": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 349355,
+  "duration_s": 10.0,
+  "file": "jolie_odell.flac",
+  "gender": "female",
+  "mean_rms_db": -29.36,
+  "median_f0_hz": 230.3,
+  "rate_onsets_per_s": 6.0,
+  "sha256": "d74af0e0df2ceefc030a263a1373e31cfb146437abf6d24b1d5c8b2e461b3cea",
+  "spectral_centroid_hz": 1517.5,
+  "tone_tags": [
+   "bright",
+   "lively"
+  ]
+ },
+ "joy_easton": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 285917,
+  "duration_s": 7.84,
+  "file": "joy_easton.flac",
+  "gender": "female",
+  "mean_rms_db": -28.5,
+  "median_f0_hz": 201.6,
+  "rate_onsets_per_s": 7.4,
+  "sha256": "8a86980cf24eee24153dc32e5b6f008eb9beb7e4412ecd999a464be8652e0351",
+  "spectral_centroid_hz": 1604.1,
+  "tone_tags": [
+   "warm"
+  ]
+ },
+ "julia_niedermaier": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 0.9992,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 312091,
+  "duration_s": 9.622,
+  "file": "julia_niedermaier.flac",
+  "gender": "female",
+  "mean_rms_db": -30.69,
+  "median_f0_hz": 255.5,
+  "rate_onsets_per_s": 4.99,
+  "sha256": "7b976a47ff1bd560ed4b936f9a7b5c47c46af974a4d6ac7e6f534e88351330b7",
+  "spectral_centroid_hz": 1671.4,
+  "tone_tags": [
+   "bright",
+   "lively"
+  ]
+ },
+ "julie_vw": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 238023,
+  "duration_s": 7.783,
+  "file": "julie_vw.flac",
+  "gender": "female",
+  "mean_rms_db": -32.38,
+  "median_f0_hz": 193.7,
+  "rate_onsets_per_s": 5.91,
+  "sha256": "3d7aa86c04fd83e64e1d6d531500e0cbf46c120ed8b073a2cfcec8f268c5b27e",
+  "spectral_centroid_hz": 1797.5,
+  "tone_tags": [
+   "bright",
+   "lively"
+  ]
+ },
+ "kara_shallenberg": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 276537,
+  "duration_s": 7.0,
+  "file": "kara_shallenberg.flac",
+  "gender": "female",
+  "mean_rms_db": -26.21,
+  "median_f0_hz": 189.2,
+  "rate_onsets_per_s": 7.71,
+  "sha256": "1163609741cebd91721dc75ed1a130e819ee0143bf8009a146c468c4cdc8d38d",
+  "spectral_centroid_hz": 1551.8,
+  "tone_tags": [
+   "warm",
+   "calm"
+  ]
+ },
+ "karen_savage": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 318313,
+  "duration_s": 8.533,
+  "file": "karen_savage.flac",
+  "gender": "female",
+  "mean_rms_db": -31.02,
+  "median_f0_hz": 211.2,
+  "rate_onsets_per_s": 4.92,
+  "sha256": "ffa1f967ec7c35943c7582df209fbc22a78befd4bab17d6426e70100916c1994",
+  "spectral_centroid_hz": 2235.5,
+  "tone_tags": [
+   "bright",
+   "lively"
+  ]
+ },
+ "karen_savage2": {
+  "accent_check": {
+   "group": "other",
+   "group_prob": 0.7438,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "singapore"
+  },
+  "bytes": 327060,
+  "duration_s": 9.04,
+  "file": "karen_savage2.flac",
+  "gender": "female",
+  "mean_rms_db": -28.24,
+  "median_f0_hz": 197.0,
+  "rate_onsets_per_s": 7.52,
+  "sha256": "bb92bc05208cd4e8448ad4c824bc4790175e07528f7a79a244ea8238d6d8848b",
+  "spectral_centroid_hz": 1604.4,
+  "tone_tags": [
+   "warm"
+  ]
+ },
+ "kathryn_louise": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 291346,
+  "duration_s": 9.76,
+  "file": "kathryn_louise.flac",
+  "gender": "female",
+  "mean_rms_db": -28.55,
+  "median_f0_hz": 183.3,
+  "rate_onsets_per_s": 5.12,
+  "sha256": "2f71d428fcb476997c5b4aac5d9073bfa94e6cc233a77b6eeede44ce49034aa3",
+  "spectral_centroid_hz": 1488.3,
+  "tone_tags": [
+   "deep",
+   "warm",
+   "calm"
+  ]
+ },
+ "kent_f": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 300701,
+  "duration_s": 8.76,
+  "file": "kent_f.flac",
+  "gender": "male",
+  "mean_rms_db": -29.86,
+  "median_f0_hz": 90.9,
+  "rate_onsets_per_s": 6.51,
+  "sha256": "5e0ef7b3ccda20b3c375d882d3725ec561cca453f48c84a16a90f61e50d4873c",
+  "spectral_centroid_hz": 1230.8,
+  "tone_tags": [
+   "deep",
+   "warm"
+  ]
+ },
+ "kris_moore": {
+  "accent_check": {
+   "group": "other",
+   "group_prob": 0.9997,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "newzealand"
+  },
+  "bytes": 290346,
+  "duration_s": 8.617,
+  "file": "kris_moore.flac",
+  "gender": "female",
+  "mean_rms_db": -33.25,
+  "median_f0_hz": 183.3,
+  "rate_onsets_per_s": 5.34,
+  "sha256": "4f0c19faae770f864eb3e3d642d9dc1c529b2261336da93970027b4fc05fdf24",
+  "spectral_centroid_hz": 1611.4,
+  "tone_tags": [
+   "deep"
+  ]
+ },
+ "kristen_mcquillin": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 249754,
+  "duration_s": 8.022,
+  "file": "kristen_mcquillin.flac",
+  "gender": "female",
+  "mean_rms_db": -28.83,
+  "median_f0_hz": 170.5,
+  "rate_onsets_per_s": 4.86,
+  "sha256": "e8aa402fd7d0ba2e69658025426e2781a57d2c197586f86c56101332819aed30",
+  "spectral_centroid_hz": 1392.2,
+  "tone_tags": [
+   "deep",
+   "warm"
+  ]
+ },
+ "kristin_barkhurst": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 350805,
+  "duration_s": 10.124,
+  "file": "kristin_barkhurst.flac",
+  "gender": "female",
+  "mean_rms_db": -27.88,
+  "median_f0_hz": 201.6,
+  "rate_onsets_per_s": 6.12,
+  "sha256": "65d35adf8f1d4d33259c4ab13192e74ae635088ea60ac968a361bbb459da1bb9",
+  "spectral_centroid_hz": 1514.5,
+  "tone_tags": [
+   "warm"
+  ]
+ },
+ "kristin_hughes": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 321335,
+  "duration_s": 8.719,
+  "file": "kristin_hughes.flac",
+  "gender": "female",
+  "mean_rms_db": -27.65,
+  "median_f0_hz": 192.5,
+  "rate_onsets_per_s": 6.42,
+  "sha256": "69c9e3059fe688f9c10fd7ba6b27bb999387745d58addacb20d8bb0122a02401",
+  "spectral_centroid_hz": 1537.0,
+  "tone_tags": [
+   "warm",
+   "lively"
+  ]
+ },
+ "kristin_hughes-angry": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 372712,
+  "duration_s": 9.718,
+  "file": "kristin_hughes-angry.flac",
+  "gender": "female",
+  "mean_rms_db": -24.72,
+  "median_f0_hz": 159.1,
+  "rate_onsets_per_s": 5.76,
+  "sha256": "91f48b8fa9e7f778cd603cd87fd34cda9a2b887bc280263be1b60d1166608914",
+  "spectral_centroid_hz": 1853.5,
+  "tone_tags": [
+   "deep",
+   "clear"
+  ]
+ },
+ "kristin_hughes-expressive": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 310888,
+  "duration_s": 8.684,
+  "file": "kristin_hughes-expressive.flac",
+  "gender": "female",
+  "mean_rms_db": -29.6,
+  "median_f0_hz": 160.0,
+  "rate_onsets_per_s": 6.56,
+  "sha256": "eff896ae45a5614ae9e5df46c39a2617e39b9655e5b990ad63ec1d8f966daca0",
+  "spectral_centroid_hz": 1579.9,
+  "tone_tags": [
+   "deep"
+  ]
+ },
+ "kristin_hughes-poetic": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 0.9931,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "canada"
+  },
+  "bytes": 213388,
+  "duration_s": 6.034,
+  "file": "kristin_hughes-poetic.flac",
+  "gender": "male",
+  "mean_rms_db": -24.91,
+  "median_f0_hz": 146.8,
+  "rate_onsets_per_s": 4.14,
+  "sha256": "6c6e93d897ef108d94ebb12a3141900f9901bbb2a7fe69f1b50249bd26b05b1e",
+  "spectral_centroid_hz": 1689.0,
+  "tone_tags": [
+   "bright",
+   "clear",
+   "calm"
+  ]
+ },
+ "kristin_hughes-sad": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 269088,
+  "duration_s": 6.873,
+  "file": "kristin_hughes-sad.flac",
+  "gender": "male",
+  "mean_rms_db": -26.19,
+  "median_f0_hz": 154.6,
+  "rate_onsets_per_s": 4.66,
+  "sha256": "0dfd43336e1031177bc2690e3b20e57db9a755e53a98d2460cae71a527df5f4f",
+  "spectral_centroid_hz": 1987.6,
+  "tone_tags": [
+   "bright",
+   "clear",
+   "calm"
+  ]
+ },
+ "kumarei": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 288168,
+  "duration_s": 9.88,
+  "file": "kumarei.flac",
+  "gender": "male",
+  "mean_rms_db": -30.51,
+  "median_f0_hz": 148.5,
+  "rate_onsets_per_s": 5.97,
+  "sha256": "e71e189933c384e9b92c8cfee4091a844f56b1a0155ce74f0a706b199f23de72",
+  "spectral_centroid_hz": 1297.6,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "kyle_donelan": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 238342,
+  "duration_s": 8.336,
+  "file": "kyle_donelan.flac",
+  "gender": "male",
+  "mean_rms_db": -30.57,
+  "median_f0_hz": 114.5,
+  "rate_onsets_per_s": 6.48,
+  "sha256": "56e6afee2487bc7c94d3e8df2506ce1662331e034d90c3f6ab89a4bb47e8dd38",
+  "spectral_centroid_hz": 1253.5,
+  "tone_tags": [
+   "warm"
+  ]
+ },
+ "larry_wilson": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 403220,
+  "duration_s": 11.784,
+  "file": "larry_wilson.flac",
+  "gender": "male",
+  "mean_rms_db": -27.49,
+  "median_f0_hz": 133.8,
+  "rate_onsets_per_s": 6.79,
+  "sha256": "ab36919a7f6a4934a409609fb00b2a3527eedfd0c492a4c72da48654c2c82075",
+  "spectral_centroid_hz": 1310.4,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "lars_rolander": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 323333,
+  "duration_s": 10.844,
+  "file": "lars_rolander.flac",
+  "gender": "male",
+  "mean_rms_db": -29.41,
+  "median_f0_hz": 89.8,
+  "rate_onsets_per_s": 5.35,
+  "sha256": "ee9526dadd31c961dc8ea9563ddf3d0f709a4798dae1dd6f0845cbeabb114228",
+  "spectral_centroid_hz": 1557.5,
+  "tone_tags": [
+   "deep"
+  ]
+ },
+ "laura_caldwell": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 324924,
+  "duration_s": 8.64,
+  "file": "laura_caldwell.flac",
+  "gender": "female",
+  "mean_rms_db": -26.75,
+  "median_f0_hz": 166.7,
+  "rate_onsets_per_s": 5.67,
+  "sha256": "b42f27923bc1cdf4f454f3fb8d289e33268e983a734ed6612dcee22de5d9f569",
+  "spectral_centroid_hz": 1807.3,
+  "tone_tags": [
+   "deep",
+   "clear"
+  ]
+ },
+ "laurie_anne_walden": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 202972,
+  "duration_s": 5.945,
+  "file": "laurie_anne_walden.flac",
+  "gender": "female",
+  "mean_rms_db": -29.02,
+  "median_f0_hz": 179.6,
+  "rate_onsets_per_s": 6.9,
+  "sha256": "4bf5c43ec9544570ef7d2cb2e152d2c59661cf537f52e8220da2d1a7875d1515",
+  "spectral_centroid_hz": 1358.7,
+  "tone_tags": [
+   "deep",
+   "warm",
+   "lively"
+  ]
+ },
+ "lily_took": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "canada"
+  },
+  "bytes": 359019,
+  "duration_s": 10.04,
+  "file": "lily_took.flac",
+  "gender": "female",
+  "mean_rms_db": -27.78,
+  "median_f0_hz": 263.0,
+  "rate_onsets_per_s": 5.18,
+  "sha256": "40a69fb08b38b1b4edd29939c41da0ddf0a9cc37daf3875c7984b08deddb4816",
+  "spectral_centroid_hz": 1887.8,
+  "tone_tags": [
+   "bright",
+   "clear"
+  ]
+ },
+ "linda_jenner": {
+  "accent_check": {
+   "group": "other",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "australia"
+  },
+  "bytes": 341799,
+  "duration_s": 10.369,
+  "file": "linda_jenner.flac",
+  "gender": "female",
+  "mean_rms_db": -31.35,
+  "median_f0_hz": 193.7,
+  "rate_onsets_per_s": 6.08,
+  "sha256": "0ced1ace17fdbcadc913e7bdca98472b09292f9de57a5fc9514a8457c859446c",
+  "spectral_centroid_hz": 1835.5,
+  "tone_tags": [
+   "bright",
+   "calm"
+  ]
+ },
+ "linda_johnson": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 313644,
+  "duration_s": 9.44,
+  "file": "linda_johnson.flac",
+  "gender": "female",
+  "mean_rms_db": -26.98,
+  "median_f0_hz": 207.6,
+  "rate_onsets_per_s": 5.72,
+  "sha256": "54797cf8111c5826d67fcf3c3a82293e6f6f6e8610a2fd51c90a7d3bc920ce47",
+  "spectral_centroid_hz": 1637.0,
+  "tone_tags": [
+   "bright",
+   "calm"
+  ]
+ },
+ "lizzie_driver": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 408745,
+  "duration_s": 11.92,
+  "file": "lizzie_driver.flac",
+  "gender": "female",
+  "mean_rms_db": -28.57,
+  "median_f0_hz": 225.0,
+  "rate_onsets_per_s": 5.96,
+  "sha256": "08649d0c3a040cc1f79345e2214b77df3740750d4df5c19eb5bb03805b2c53c0",
+  "spectral_centroid_hz": 1687.7,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "lucy_burgoyne": {
+  "accent_check": {
+   "group": "other",
+   "group_prob": 0.9988,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "african"
+  },
+  "bytes": 289729,
+  "duration_s": 8.8,
+  "file": "lucy_burgoyne.flac",
+  "gender": "male",
+  "mean_rms_db": -29.96,
+  "median_f0_hz": 145.9,
+  "rate_onsets_per_s": 6.93,
+  "sha256": "267c70c874acffb931dd26fb3f274fc7230cb738776cbe6f2b83de07ce2efc58",
+  "spectral_centroid_hz": 1585.3,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "magdalena": {
+  "accent_check": {
+   "group": "other",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "australia"
+  },
+  "bytes": 229643,
+  "duration_s": 6.44,
+  "file": "magdalena.flac",
+  "gender": "female",
+  "mean_rms_db": -30.18,
+  "median_f0_hz": 165.2,
+  "rate_onsets_per_s": 6.99,
+  "sha256": "c8d01ff3f16328f079d0a8fb291dc62fb54982570de7715a96ae17ae63b84214",
+  "spectral_centroid_hz": 1935.7,
+  "tone_tags": [
+   "deep",
+   "lively"
+  ]
+ },
+ "maria_kasper": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 334593,
+  "duration_s": 10.757,
+  "file": "maria_kasper.flac",
+  "gender": "female",
+  "mean_rms_db": -29.39,
+  "median_f0_hz": 217.4,
+  "rate_onsets_per_s": 6.04,
+  "sha256": "d60477e6c86dff0a1d2633bd1a922897a161f0549ceaa262d2306af277bbdad1",
+  "spectral_centroid_hz": 1849.2,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "maria_kasper2": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 248709,
+  "duration_s": 7.442,
+  "file": "maria_kasper2.flac",
+  "gender": "female",
+  "mean_rms_db": -26.73,
+  "median_f0_hz": 193.7,
+  "rate_onsets_per_s": 5.37,
+  "sha256": "e606a46e74ac3bd7528b0c891d77d5872b31653e59ba63b8fd7493cd1d5ec075",
+  "spectral_centroid_hz": 1516.3,
+  "tone_tags": [
+   "warm"
+  ]
+ },
+ "marianne_coleman-hipkins": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 0.9997,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 257835,
+  "duration_s": 7.494,
+  "file": "marianne_coleman-hipkins.flac",
+  "gender": "female",
+  "mean_rms_db": -30.84,
+  "median_f0_hz": 198.2,
+  "rate_onsets_per_s": 7.47,
+  "sha256": "7922b24df37d6d0797dea63f477e115d1efa06d627913c48cef15673235e5022",
+  "spectral_centroid_hz": 1381.4,
+  "tone_tags": [
+   "warm",
+   "lively"
+  ]
+ },
+ "mark_f_smith": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 277871,
+  "duration_s": 8.87,
+  "file": "mark_f_smith.flac",
+  "gender": "male",
+  "mean_rms_db": -30.91,
+  "median_f0_hz": 87.3,
+  "rate_onsets_per_s": 5.98,
+  "sha256": "1cccb34b5482566b7c9642159d2c4c41d56e944daa6587dcff4adea553de421b",
+  "spectral_centroid_hz": 1392.3,
+  "tone_tags": [
+   "deep"
+  ]
+ },
+ "mark_nelson": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 283401,
+  "duration_s": 8.499,
+  "file": "mark_nelson.flac",
+  "gender": "male",
+  "mean_rms_db": -25.78,
+  "median_f0_hz": 125.6,
+  "rate_onsets_per_s": 7.3,
+  "sha256": "9a04f5d6ecac173a90c3fd6f87df46747cb6cc041c5ad1b49113022202a79c86",
+  "spectral_centroid_hz": 1245.5,
+  "tone_tags": [
+   "warm"
+  ]
+ },
+ "matt_wills": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 313648,
+  "duration_s": 9.56,
+  "file": "matt_wills.flac",
+  "gender": "male",
+  "mean_rms_db": -26.88,
+  "median_f0_hz": 89.3,
+  "rate_onsets_per_s": 6.59,
+  "sha256": "8af193243350fb28de792b94ea83f4640a7cec19ab070ebc00fb77f7797e72b7",
+  "spectral_centroid_hz": 1076.0,
+  "tone_tags": [
+   "deep",
+   "warm"
+  ]
+ },
+ "may_low": {
+  "accent_check": {
+   "group": "other",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "australia"
+  },
+  "bytes": 231810,
+  "duration_s": 6.331,
+  "file": "may_low.flac",
+  "gender": "female",
+  "mean_rms_db": -28.49,
+  "median_f0_hz": 216.8,
+  "rate_onsets_per_s": 6.0,
+  "sha256": "ed120b3813ce1d546b3d4f4a50ac2f3880510f1a936d995da1a120f9b3f9f387",
+  "spectral_centroid_hz": 1885.4,
+  "tone_tags": [
+   "bright",
+   "lively"
+  ]
+ },
+ "melora": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 278294,
+  "duration_s": 8.24,
+  "file": "melora.flac",
+  "gender": "female",
+  "mean_rms_db": -28.55,
+  "median_f0_hz": 177.6,
+  "rate_onsets_per_s": 6.43,
+  "sha256": "ab712f770a64d9ed7040939849dfc4b23f02750df48f115d434351979205b919",
+  "spectral_centroid_hz": 1319.5,
+  "tone_tags": [
+   "deep",
+   "warm",
+   "lively"
+  ]
+ },
+ "mezzogal": {
+  "accent_check": {
+   "group": "other",
+   "group_prob": 0.947,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "hongkong"
+  },
+  "bytes": 257789,
+  "duration_s": 6.92,
+  "file": "mezzogal.flac",
+  "gender": "female",
+  "mean_rms_db": -27.91,
+  "median_f0_hz": 199.3,
+  "rate_onsets_per_s": 7.37,
+  "sha256": "ab4b362f5903cdfa63a0bbc3afc7ef8d7ed5f4258e0e4ea65af0a00f46c67e32",
+  "spectral_centroid_hz": 1610.1,
+  "tone_tags": [
+   "lively"
+  ]
+ },
+ "mike_pelton": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 273539,
+  "duration_s": 8.916,
+  "file": "mike_pelton.flac",
+  "gender": "male",
+  "mean_rms_db": -26.78,
+  "median_f0_hz": 143.4,
+  "rate_onsets_per_s": 6.62,
+  "sha256": "d614eec71406c0640aca60a5802287703c6471852a0d6303a442d11db2c50b8a",
+  "spectral_centroid_hz": 1339.9,
+  "tone_tags": [
+   "bright",
+   "lively"
+  ]
+ },
+ "mil_nicholson": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 0.5286,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "african"
+  },
+  "bytes": 321212,
+  "duration_s": 10.8,
+  "file": "mil_nicholson.flac",
+  "gender": "male",
+  "mean_rms_db": -29.27,
+  "median_f0_hz": 145.9,
+  "rate_onsets_per_s": 5.74,
+  "sha256": "72ed579f5a2816bf40619638afe35ff3f7bfcb6336331bac4cf5a39f7461bd2c",
+  "spectral_centroid_hz": 1440.5,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "miranda_stinson": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 343614,
+  "duration_s": 10.04,
+  "file": "miranda_stinson.flac",
+  "gender": "female",
+  "mean_rms_db": -28.84,
+  "median_f0_hz": 198.2,
+  "rate_onsets_per_s": 5.28,
+  "sha256": "c2623b3d0cb73037f61ce6c11a0ac9e8bfa3b3aff1b0f643d3d7d2a91b5f7ef8",
+  "spectral_centroid_hz": 1643.4,
+  "tone_tags": [
+   "calm"
+  ]
+ },
+ "nancy_roberts": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 371755,
+  "duration_s": 10.6,
+  "file": "nancy_roberts.flac",
+  "gender": "female",
+  "mean_rms_db": -26.84,
+  "median_f0_hz": 169.6,
+  "rate_onsets_per_s": 6.32,
+  "sha256": "158253709da3a0f7f9dca0c12a5759c172835628301dbad5afd157be54adc4fb",
+  "spectral_centroid_hz": 1544.0,
+  "tone_tags": [
+   "deep",
+   "warm"
+  ]
+ },
+ "nicholas_james_bridgewater": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 0.9995,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 486538,
+  "duration_s": 16.466,
+  "file": "nicholas_james_bridgewater.flac",
+  "gender": "male",
+  "mean_rms_db": -33.62,
+  "median_f0_hz": 117.8,
+  "rate_onsets_per_s": 5.34,
+  "sha256": "835c9293d55461a65ef0dcb34b9fd92e63197bb62baaa69abe90901d3a899802",
+  "spectral_centroid_hz": 1661.8,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "padraig_o'hiceadha": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 199964,
+  "duration_s": 6.095,
+  "file": "padraig_o'hiceadha.flac",
+  "gender": "male",
+  "mean_rms_db": -27.48,
+  "median_f0_hz": 134.6,
+  "rate_onsets_per_s": 5.58,
+  "sha256": "e9bbdcec567ac2c6b3202a9f5664217b71edfab879bd3fa7d9df678d949de66f",
+  "spectral_centroid_hz": 1611.5,
+  "tone_tags": [
+   "bright",
+   "clear"
+  ]
+ },
+ "padraig_o'hiceadha-lyrical": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 0.9372,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 276639,
+  "duration_s": 8.196,
+  "file": "padraig_o'hiceadha-lyrical.flac",
+  "gender": "male",
+  "mean_rms_db": -31.59,
+  "median_f0_hz": 133.8,
+  "rate_onsets_per_s": 6.22,
+  "sha256": "8b85f2c62af5998995093458c2976fe535cac88278d69e07704e66763fc101bf",
+  "spectral_centroid_hz": 1711.2,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "padraig_o'hiceadha2": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 0.9225,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "ireland"
+  },
+  "bytes": 225295,
+  "duration_s": 6.676,
+  "file": "padraig_o'hiceadha2.flac",
+  "gender": "male",
+  "mean_rms_db": -27.85,
+  "median_f0_hz": 139.3,
+  "rate_onsets_per_s": 5.54,
+  "sha256": "bbd69b39f2b1aecff792f2e3adc17e4cd8308eb49a8d5d6c566f881f6a7373ef",
+  "spectral_centroid_hz": 1767.3,
+  "tone_tags": [
+   "bright",
+   "clear"
+  ]
+ },
+ "pam_castille": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 403611,
+  "duration_s": 12.04,
+  "file": "pam_castille.flac",
+  "gender": "male",
+  "mean_rms_db": -33.04,
+  "median_f0_hz": 156.4,
+  "rate_onsets_per_s": 5.07,
+  "sha256": "ae5ac146f7083f41a1d2ae5d1bde8d876baca42635ab1b9059ed2a705b4c8e07",
+  "spectral_centroid_hz": 2134.4,
+  "tone_tags": [
+   "bright",
+   "lively"
+  ]
+ },
+ "perry_clayton": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 231409,
+  "duration_s": 7.674,
+  "file": "perry_clayton.flac",
+  "gender": "male",
+  "mean_rms_db": -28.97,
+  "median_f0_hz": 140.5,
+  "rate_onsets_per_s": 6.39,
+  "sha256": "57be8b3eac1a668cb70441f80954a631afef8c4bf8ccb3e458166aa858152efe",
+  "spectral_centroid_hz": 1303.0,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "peter_bishop": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 274999,
+  "duration_s": 8.115,
+  "file": "peter_bishop.flac",
+  "gender": "male",
+  "mean_rms_db": -29.53,
+  "median_f0_hz": 73.8,
+  "rate_onsets_per_s": 6.41,
+  "sha256": "f97c472b7e1d806d996fc579b946679a546756ee79d8383ac07f03d354ea1462",
+  "spectral_centroid_hz": 1376.5,
+  "tone_tags": [
+   "deep",
+   "lively"
+  ]
+ },
+ "peter_yearsley": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 195717,
+  "duration_s": 5.945,
+  "file": "peter_yearsley.flac",
+  "gender": "male",
+  "mean_rms_db": -33.01,
+  "median_f0_hz": 85.3,
+  "rate_onsets_per_s": 6.73,
+  "sha256": "67a258043fe2d7983f7dfe8a36072c5ba879d536fb5797feba121313dbe1e749",
+  "spectral_centroid_hz": 1448.7,
+  "tone_tags": [
+   "deep",
+   "lively"
+  ]
+ },
+ "phil_chenevert": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 296237,
+  "duration_s": 9.137,
+  "file": "phil_chenevert.flac",
+  "gender": "male",
+  "mean_rms_db": -30.37,
+  "median_f0_hz": 100.8,
+  "rate_onsets_per_s": 6.57,
+  "sha256": "2c66f024ceee942fec277f9700d07abcffcd5dbccb81e714eb48d95505f117da",
+  "spectral_centroid_hz": 1471.8,
+  "tone_tags": [
+   "deep",
+   "lively"
+  ]
+ },
+ "philippa": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 347764,
+  "duration_s": 10.04,
+  "file": "philippa.flac",
+  "gender": "female",
+  "mean_rms_db": -28.89,
+  "median_f0_hz": 204.0,
+  "rate_onsets_per_s": 4.88,
+  "sha256": "f6b7bbb70d906bb81a92bcd75842a44cadae07c85f3c0ce28e6ccf7012502605",
+  "spectral_centroid_hz": 1660.6,
+  "tone_tags": [
+   "lively"
+  ]
+ },
+ "phillip_dyer": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 261953,
+  "duration_s": 8.8,
+  "file": "phillip_dyer.flac",
+  "gender": "male",
+  "mean_rms_db": -29.98,
+  "median_f0_hz": 86.3,
+  "rate_onsets_per_s": 5.91,
+  "sha256": "50776264856062a6d92224bef2789ae1e8952e2779b2e2206d3f15b0d05d7685",
+  "spectral_centroid_hz": 1097.6,
+  "tone_tags": [
+   "deep",
+   "warm"
+  ]
+ },
+ "rachael_nowotny": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 0.9982,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "scotland"
+  },
+  "bytes": 347662,
+  "duration_s": 10.612,
+  "file": "rachael_nowotny.flac",
+  "gender": "female",
+  "mean_rms_db": -36.17,
+  "median_f0_hz": 178.6,
+  "rate_onsets_per_s": 6.41,
+  "sha256": "625222d7380da5340a4e0d064965057a0ece7733598b06fa47fad279db9edf14",
+  "spectral_centroid_hz": 1686.1,
+  "tone_tags": [
+   "deep",
+   "lively"
+  ]
+ },
+ "rachael_nowotny2": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 219278,
+  "duration_s": 6.722,
+  "file": "rachael_nowotny2.flac",
+  "gender": "female",
+  "mean_rms_db": -33.53,
+  "median_f0_hz": 197.0,
+  "rate_onsets_per_s": 6.84,
+  "sha256": "590920053cf49f1ac76f12fbb89b40cd9a2adcbf04fdb8f5ac4b2789d2789812",
+  "spectral_centroid_hz": 1387.9,
+  "tone_tags": [
+   "warm"
+  ]
+ },
+ "rachel": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 326310,
+  "duration_s": 10.08,
+  "file": "rachel.flac",
+  "gender": "female",
+  "mean_rms_db": -27.68,
+  "median_f0_hz": 281.9,
+  "rate_onsets_per_s": 3.67,
+  "sha256": "742fd7d694e1f9827b01611abeb49be9fd6c197500514b13e68a6ba67c33cd56",
+  "spectral_centroid_hz": 1845.9,
+  "tone_tags": [
+   "bright",
+   "clear"
+  ]
+ },
+ "rachel_lintern": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 429977,
+  "duration_s": 12.52,
+  "file": "rachel_lintern.flac",
+  "gender": "female",
+  "mean_rms_db": -29.34,
+  "median_f0_hz": 184.9,
+  "rate_onsets_per_s": 5.35,
+  "sha256": "ff880dbd7b2cd246c985d573f983cff675d7f9f3c973ac157a5b6a94cf515d75",
+  "spectral_centroid_hz": 1867.2,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "rebecca_braunert-plunkett": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 0.9935,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 397321,
+  "duration_s": 12.27,
+  "file": "rebecca_braunert-plunkett.flac",
+  "gender": "female",
+  "mean_rms_db": -29.66,
+  "median_f0_hz": 216.1,
+  "rate_onsets_per_s": 5.79,
+  "sha256": "61916a9b3f6d45d785d347221f5a76433e1f3e7034c91b01515753e60d2066f9",
+  "spectral_centroid_hz": 1637.8,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "reeses118": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 333587,
+  "duration_s": 10.0,
+  "file": "reeses118.flac",
+  "gender": "female",
+  "mean_rms_db": -28.69,
+  "median_f0_hz": 199.3,
+  "rate_onsets_per_s": 6.2,
+  "sha256": "2357c8b57485adb6de9d90b10b24134cf661d3da7d8c3935de997c2efef1573f",
+  "spectral_centroid_hz": 1612.2,
+  "tone_tags": [
+   "calm"
+  ]
+ },
+ "rob_smith": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 323961,
+  "duration_s": 9.52,
+  "file": "rob_smith.flac",
+  "gender": "male",
+  "mean_rms_db": -29.12,
+  "median_f0_hz": 95.2,
+  "rate_onsets_per_s": 7.56,
+  "sha256": "eb51164a8895619e3b37d606dc83e7b75ff537c240d22b9d658ab32c460f3049",
+  "spectral_centroid_hz": 1274.2,
+  "tone_tags": [
+   "deep",
+   "warm"
+  ]
+ },
+ "robert_garrison": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 321471,
+  "duration_s": 10.6,
+  "file": "robert_garrison.flac",
+  "gender": "male",
+  "mean_rms_db": -28.23,
+  "median_f0_hz": 95.2,
+  "rate_onsets_per_s": 5.85,
+  "sha256": "e3daa33338854ac040e25f50823dcdd7ab561b21fa2819923dd07853ee7b5a85",
+  "spectral_centroid_hz": 1213.1,
+  "tone_tags": [
+   "deep",
+   "warm",
+   "calm"
+  ]
+ },
+ "robert_middleton": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 357096,
+  "duration_s": 11.2,
+  "file": "robert_middleton.flac",
+  "gender": "male",
+  "mean_rms_db": -29.39,
+  "median_f0_hz": 98.5,
+  "rate_onsets_per_s": 6.43,
+  "sha256": "59afe6570bfac05b865923d57b9f7ded3d262d6d5de7e01e8f5931f1ce1c7870",
+  "spectral_centroid_hz": 1433.2,
+  "tone_tags": [
+   "deep",
+   "calm"
+  ]
+ },
+ "rosslyn_carlyle": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 0.9975,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "wales"
+  },
+  "bytes": 196530,
+  "duration_s": 6.641,
+  "file": "rosslyn_carlyle.flac",
+  "gender": "female",
+  "mean_rms_db": -35.31,
+  "median_f0_hz": 196.5,
+  "rate_onsets_per_s": 6.48,
+  "sha256": "af8e7013bb964a4937d958c57925f1cc04ad587d347a5a949118e567a3e11352",
+  "spectral_centroid_hz": 1768.6,
+  "tone_tags": [
+   "bright",
+   "lively"
+  ]
+ },
+ "ruth_golding": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 295300,
+  "duration_s": 8.36,
+  "file": "ruth_golding.flac",
+  "gender": "female",
+  "mean_rms_db": -28.32,
+  "median_f0_hz": 162.8,
+  "rate_onsets_per_s": 5.98,
+  "sha256": "f381a6ea1e26bcd24f30a61946ec8056cc34eea6bfdbcaad72efd2f72ebd2405",
+  "spectral_centroid_hz": 1818.6,
+  "tone_tags": [
+   "deep"
+  ]
+ },
+ "ryan_bradburn": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "canada"
+  },
+  "bytes": 392338,
+  "duration_s": 11.957,
+  "file": "ryan_bradburn.flac",
+  "gender": "male",
+  "mean_rms_db": -28.64,
+  "median_f0_hz": 128.5,
+  "rate_onsets_per_s": 5.85,
+  "sha256": "47ccda33c1a1b6368c0ec98d0197acc889fe470f3ea0d90e71a84a3ac6cf9dd4",
+  "spectral_centroid_hz": 1618.7,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "sarah_holtz": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 360627,
+  "duration_s": 10.791,
+  "file": "sarah_holtz.flac",
+  "gender": "female",
+  "mean_rms_db": -32.07,
+  "median_f0_hz": 277.1,
+  "rate_onsets_per_s": 4.73,
+  "sha256": "586c977def10ad53607781089584e9f86f91d8544a36f1ef919f7f1394461525",
+  "spectral_centroid_hz": 1579.6,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "sean_daeley": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 341882,
+  "duration_s": 10.525,
+  "file": "sean_daeley.flac",
+  "gender": "male",
+  "mean_rms_db": -29.77,
+  "median_f0_hz": 117.8,
+  "rate_onsets_per_s": 5.7,
+  "sha256": "b2a699e288d0f0f76d6226f5d974b1fca7346b2dd65b138caa1beef31e7e7f6b",
+  "spectral_centroid_hz": 1665.7,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "sean_michael_hogan": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 221617,
+  "duration_s": 6.554,
+  "file": "sean_michael_hogan.flac",
+  "gender": "male",
+  "mean_rms_db": -31.98,
+  "median_f0_hz": 81.9,
+  "rate_onsets_per_s": 6.87,
+  "sha256": "c822c4d44d1356eb6933a3100921873dc6bcda94d93282c380cf02f616373b4a",
+  "spectral_centroid_hz": 1461.1,
+  "tone_tags": [
+   "deep",
+   "calm"
+  ]
+ },
+ "semantic_nuance": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 0.9635,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 262390,
+  "duration_s": 7.851,
+  "file": "semantic_nuance.flac",
+  "gender": "female",
+  "mean_rms_db": -32.98,
+  "median_f0_hz": 172.5,
+  "rate_onsets_per_s": 4.97,
+  "sha256": "198de10e7afabe1b43549664f9e07acae3d748cd61333ff05a8a591b8fc89944",
+  "spectral_centroid_hz": 1649.3,
+  "tone_tags": [
+   "deep"
+  ]
+ },
+ "simon_evers": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 308894,
+  "duration_s": 10.534,
+  "file": "simon_evers.flac",
+  "gender": "male",
+  "mean_rms_db": -35.14,
+  "median_f0_hz": 111.9,
+  "rate_onsets_per_s": 5.6,
+  "sha256": "3260517de0220d583890db9da0815bd0d53987b68df4d9301ff04c20a5bb64da",
+  "spectral_centroid_hz": 1848.1,
+  "tone_tags": [
+   "bright",
+   "lively"
+  ]
+ },
+ "sonja": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 0.9994,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 275018,
+  "duration_s": 7.007,
+  "file": "sonja.flac",
+  "gender": "female",
+  "mean_rms_db": -28.13,
+  "median_f0_hz": 208.8,
+  "rate_onsets_per_s": 5.71,
+  "sha256": "9df100b45a2517d6aea6960cd398c8f6ac5466fe28787536550a15d5832bf1f0",
+  "spectral_centroid_hz": 1689.2,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "stephanie_dupal-demartin": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 360187,
+  "duration_s": 10.24,
+  "file": "stephanie_dupal-demartin.flac",
+  "gender": "male",
+  "mean_rms_db": -28.4,
+  "median_f0_hz": 155.5,
+  "rate_onsets_per_s": 7.42,
+  "sha256": "ca5403539e1d3c2f65ee5bd06055d4f7415bb5a1d1e6e8e166d867c8d89f33d1",
+  "spectral_centroid_hz": 1645.9,
+  "tone_tags": [
+   "bright",
+   "clear",
+   "lively"
+  ]
+ },
+ "stepheather": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 279918,
+  "duration_s": 8.081,
+  "file": "stepheather.flac",
+  "gender": "female",
+  "mean_rms_db": -29.08,
+  "median_f0_hz": 208.2,
+  "rate_onsets_per_s": 5.07,
+  "sha256": "d0713272523ef46e3b8f8df7cb5afc47a20002da6ad6f59aee7ae7122d371d0a",
+  "spectral_centroid_hz": 1612.2,
+  "tone_tags": [
+   "bright",
+   "lively"
+  ]
+ },
+ "steve_c": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 0.9998,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 222479,
+  "duration_s": 7.024,
+  "file": "steve_c.flac",
+  "gender": "male",
+  "mean_rms_db": -26.45,
+  "median_f0_hz": 132.3,
+  "rate_onsets_per_s": 7.26,
+  "sha256": "a93b42a3d71c054a4c20dbc6efe55a4c2c3b2669a5522a8c08d7b1074b0b97d2",
+  "spectral_centroid_hz": 1566.5,
+  "tone_tags": [
+   "bright",
+   "clear"
+  ]
+ },
+ "steve_jackson": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 286111,
+  "duration_s": 8.4,
+  "file": "steve_jackson.flac",
+  "gender": "male",
+  "mean_rms_db": -27.29,
+  "median_f0_hz": 109.3,
+  "rate_onsets_per_s": 5.48,
+  "sha256": "2eefedd155eb35dc085ac1b06d798020e9a72896c87bfbe60f153260adb4cb46",
+  "spectral_centroid_hz": 1316.1,
+  "tone_tags": [
+   "warm"
+  ]
+ },
+ "steve_lawrence": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 292623,
+  "duration_s": 9.774,
+  "file": "steve_lawrence.flac",
+  "gender": "male",
+  "mean_rms_db": -32.94,
+  "median_f0_hz": 74.7,
+  "rate_onsets_per_s": 5.42,
+  "sha256": "113b9e1cd7c5534c71a4d93110a9afdccfbfdc0fad59d327d88c3a94917670a9",
+  "spectral_centroid_hz": 1279.2,
+  "tone_tags": [
+   "deep",
+   "warm",
+   "lively"
+  ]
+ },
+ "stuart_bell": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 246118,
+  "duration_s": 8.454,
+  "file": "stuart_bell.flac",
+  "gender": "male",
+  "mean_rms_db": -33.52,
+  "median_f0_hz": 131.5,
+  "rate_onsets_per_s": 5.68,
+  "sha256": "e7320e29df96bfbb43f493393fd86df479507b3a2ea34e207dcfc9fe8ea4c106",
+  "spectral_centroid_hz": 1980.5,
+  "tone_tags": [
+   "bright"
+  ]
+ },
+ "tamurile": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 323795,
+  "duration_s": 8.44,
+  "file": "tamurile.flac",
+  "gender": "male",
+  "mean_rms_db": -25.38,
+  "median_f0_hz": 130.8,
+  "rate_onsets_per_s": 6.04,
+  "sha256": "9a7d6f5cd40cc1713b098b059477c11dc1289512fdd917bd2414097b6ab83b24",
+  "spectral_centroid_hz": 1440.2,
+  "tone_tags": [
+   "bright",
+   "lively"
+  ]
+ },
+ "timothy_ferguson": {
+  "accent_check": {
+   "group": "british",
+   "group_prob": 0.9943,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "england"
+  },
+  "bytes": 256326,
+  "duration_s": 6.969,
+  "file": "timothy_ferguson.flac",
+  "gender": "male",
+  "mean_rms_db": -27.54,
+  "median_f0_hz": 135.4,
+  "rate_onsets_per_s": 7.75,
+  "sha256": "4a539cc03ea42f1f658282aba0f7238a99465c76eae54d70bf96d37f2896cb11",
+  "spectral_centroid_hz": 1531.9,
+  "tone_tags": [
+   "bright",
+   "lively"
+  ]
+ },
+ "tony_pettit": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 289185,
+  "duration_s": 8.92,
+  "file": "tony_pettit.flac",
+  "gender": "male",
+  "mean_rms_db": -29.29,
+  "median_f0_hz": 96.8,
+  "rate_onsets_per_s": 5.83,
+  "sha256": "56a8502e49678ad59154001abd39989cc223b811129be6e45a4c56444529350c",
+  "spectral_centroid_hz": 1403.2,
+  "tone_tags": [
+   "deep"
+  ]
+ },
+ "tricia_g": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 247835,
+  "duration_s": 6.792,
+  "file": "tricia_g.flac",
+  "gender": "female",
+  "mean_rms_db": -29.57,
+  "median_f0_hz": 188.1,
+  "rate_onsets_per_s": 7.36,
+  "sha256": "9b804f47116a55c446d493ff202f21c0bbfb41ad4aefc14f433ac01ad6594395",
+  "spectral_centroid_hz": 2014.9,
+  "tone_tags": [
+   "bright",
+   "lively"
+  ]
+ },
+ "tricia_g2": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 288385,
+  "duration_s": 8.336,
+  "file": "tricia_g2.flac",
+  "gender": "female",
+  "mean_rms_db": -25.09,
+  "median_f0_hz": 191.4,
+  "rate_onsets_per_s": 8.04,
+  "sha256": "8ad68ea4e815d9d720a36c5251e1b6246095ef5eaab3a3a8d6dbdc086e3a4a89",
+  "spectral_centroid_hz": 1387.9,
+  "tone_tags": [
+   "warm"
+  ]
+ },
+ "voicebynatalie": {
+  "accent_check": {
+   "group": "us",
+   "group_prob": 1.0,
+   "model": "CommonAccent (Jzuluaga/accent-id-commonaccent_xlsr-en-english)",
+   "top_label": "us"
+  },
+  "bytes": 335053,
+  "duration_s": 10.0,
+  "file": "voicebynatalie.flac",
+  "gender": "female",
+  "mean_rms_db": -27.47,
+  "median_f0_hz": 182.8,
+  "rate_onsets_per_s": 5.2,
+  "sha256": "3a4767b601113b7d4c8911e4ec935e86a153958b5bead23d2841edf880204717",
+  "spectral_centroid_hz": 1523.6,
+  "tone_tags": [
+   "deep",
+   "warm"
+  ]
+ }
+}

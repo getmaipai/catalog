@@ -1,0 +1,5194 @@
+{
+  "source": {
+    "id": "voice-zero",
+    "corpus": "Voice-Zero, volunteer readers from LibriVox",
+    "origin": "https://github.com/OwenTyme/voice-zero",
+    "origin_commit": "490cfbee850a6d409076f477c766f567000a79b6",
+    "licence": "CC0-1.0"
+  },
+  "voices": [
+    {
+      "id": "voice-zero/a_janelle_risa",
+      "name": "Bright, lively - US woman",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "a_janelle_risa"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/a_janelle_risa.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 7.616,
+        "bytes": 238902
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/alan_davis_drake",
+      "name": "Lively - US man",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "alan_davis_drake"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/alan_davis_drake.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 7.063,
+        "bytes": 227727
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/alan_davis_drake2",
+      "name": "Lively - US man 2",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "alan_davis_drake2"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/alan_davis_drake2.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 6.687,
+        "bytes": 223001
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/alana_jordan",
+      "name": "Deep, clear - US woman",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "clear"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "alana_jordan"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/alana_jordan.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.36,
+        "bytes": 305301
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/alec_daitsman",
+      "name": "Warm - US man",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "alec_daitsman"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/alec_daitsman.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.684,
+        "bytes": 280097
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/alexander_hatton",
+      "name": "Warm - US man 2",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "alexander_hatton"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/alexander_hatton.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 9.52,
+        "bytes": 327555
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/amy_koenig",
+      "name": "Deep, warm, calm - US woman",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "warm",
+        "calm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "amy_koenig"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/amy_koenig.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 6.4,
+        "bytes": 206638
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/andi",
+      "name": "Bright - US woman",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "andi"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/andi.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 6.2,
+        "bytes": 230090
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/andy",
+      "name": "Bright - woman",
+      "detail": "Woman, accent unverified",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": false
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "andy"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/andy.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.998,
+        "bytes": 314631
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/anna_simon",
+      "name": "Warm, lively - woman",
+      "detail": "Woman, accent unverified",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "Dutch",
+        "verified": false
+      },
+      "tone_tags": [
+        "warm",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "anna_simon"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/anna_simon.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 6.613,
+        "bytes": 231947
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/anne_cheng",
+      "name": "Deep, warm - UK woman",
+      "detail": "Woman, United Kingdom",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "anne_cheng"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/anne_cheng.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10.2,
+        "bytes": 348159
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/annie_coleman_rothenberg",
+      "name": "Bright - US woman 2",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "annie_coleman_rothenberg"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/annie_coleman_rothenberg.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10,
+        "bytes": 345590
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/annise",
+      "name": "Deep, warm, lively - woman",
+      "detail": "Woman, accent unverified",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "Australian",
+        "verified": false
+      },
+      "tone_tags": [
+        "deep",
+        "warm",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "annise"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/annise.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 6.353,
+        "bytes": 226051
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/bellona_times",
+      "name": "Bright, lively - US man",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "bellona_times"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/bellona_times.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 7.154,
+        "bytes": 229985
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/ben_gr",
+      "name": "Deep, clear - US man",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "clear"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "ben_gr"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/ben_gr.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 5.706,
+        "bytes": 212254
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/ben_tucker",
+      "name": "Deep, calm - US man",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "calm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "ben_tucker"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/ben_tucker.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 7.419,
+        "bytes": 221762
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/bev_j_stevens",
+      "name": "Warm - US woman",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "bev_j_stevens"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/bev_j_stevens.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.88,
+        "bytes": 296399
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/bill_boerst",
+      "name": "Warm, lively - US man",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "warm",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "bill_boerst"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/bill_boerst.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10.832,
+        "bytes": 329846
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/bill_mosley",
+      "name": "Calm - US man",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "calm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "bill_mosley"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/bill_mosley.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 11.63,
+        "bytes": 323360
+      },
+      "render": {
+        "kind": "clip"
+      },
+      "recommended": true
+    },
+    {
+      "id": "voice-zero/brett_condron",
+      "name": "Bright - US man",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "brett_condron"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/brett_condron.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 7.92,
+        "bytes": 249322
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/bridget_gaige",
+      "name": "Bright, lively - US woman 2",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "bridget_gaige"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/bridget_gaige.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 6.569,
+        "bytes": 232353
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/browneyedgirl32382",
+      "name": "Warm - US woman 2",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "browneyedgirl32382"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/browneyedgirl32382.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10.379,
+        "bytes": 390175
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/caden_vaughn_clegg",
+      "name": "Warm, lively - US man 2",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "warm",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "caden_vaughn_clegg"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/caden_vaughn_clegg.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 6.827,
+        "bytes": 209298
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/caden_vaughn_clegg-gravel",
+      "name": "Deep, lively - UK man",
+      "detail": "Man, United Kingdom",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "caden_vaughn_clegg-gravel"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/caden_vaughn_clegg-gravel.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 7.361,
+        "bytes": 262223
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/caprisha_page",
+      "name": "Bright - US woman 3",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "caprisha_page"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/caprisha_page.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 12.368,
+        "bytes": 384792
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/caro_davy",
+      "name": "Deep, lively - UK woman",
+      "detail": "Woman, United Kingdom",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "caro_davy"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/caro_davy.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.429,
+        "bytes": 272577
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/carrie_mae_streb",
+      "name": "Bright - US woman 4",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "carrie_mae_streb"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/carrie_mae_streb.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.707,
+        "bytes": 320769
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/christine_blachford",
+      "name": "Bright, clear - UK woman",
+      "detail": "Woman, United Kingdom",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "clear"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "christine_blachford"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/christine_blachford.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 9.2,
+        "bytes": 315179
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/claudia_salto",
+      "name": "Deep - woman",
+      "detail": "Woman, accent unverified",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "German",
+        "verified": false
+      },
+      "tone_tags": [
+        "deep"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "claudia_salto"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/claudia_salto.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 14.972,
+        "bytes": 535975
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/clayton_j_smith",
+      "name": "Bright, lively - US man 2",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "clayton_j_smith"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/clayton_j_smith.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10.08,
+        "bytes": 317823
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/cori_samuel",
+      "name": "Bright - UK woman",
+      "detail": "Woman, United Kingdom",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "cori_samuel"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/cori_samuel.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.882,
+        "bytes": 298443
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/dan_mason",
+      "name": "Deep, warm - US man",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "dan_mason"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/dan_mason.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.76,
+        "bytes": 278830
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/dave_chase",
+      "name": "Deep, warm - US man 2",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "dave_chase"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/dave_chase.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 9.84,
+        "bytes": 368020
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/david_clark",
+      "name": "Deep, warm, lively - UK man",
+      "detail": "Man, United Kingdom",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "warm",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "david_clark"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/david_clark.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.87,
+        "bytes": 255192
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/david_cole",
+      "name": "Bright, lively - UK man",
+      "detail": "Man, United Kingdom",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "david_cole"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/david_cole.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 7.19,
+        "bytes": 239896
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/david_jaquay",
+      "name": "Warm - US man 3",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "david_jaquay"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/david_jaquay.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8,
+        "bytes": 257237
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/david_jaquay-english",
+      "name": "Warm, lively - UK man",
+      "detail": "Man, United Kingdom",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "warm",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "david_jaquay-english"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/david_jaquay-english.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.12,
+        "bytes": 255713
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/david_wales",
+      "name": "Deep, warm - US man 3",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "david_wales"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/david_wales.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.963,
+        "bytes": 273808
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/deanna_bovee",
+      "name": "Deep, lively - US woman",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "deanna_bovee"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/deanna_bovee.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.64,
+        "bytes": 282135
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/delibab",
+      "name": "Bright, lively - man",
+      "detail": "Man, accent unverified",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": false
+      },
+      "tone_tags": [
+        "bright",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "delibab"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/delibab.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 7.052,
+        "bytes": 211150
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/devorah_allen",
+      "name": "Bright - US woman 5",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "devorah_allen"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/devorah_allen.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.916,
+        "bytes": 314884
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/diana_majlinger",
+      "name": "Deep, lively - woman",
+      "detail": "Woman, accent unverified",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "Hungarian",
+        "verified": false
+      },
+      "tone_tags": [
+        "deep",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "diana_majlinger"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/diana_majlinger.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 6.8,
+        "bytes": 233400
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/diana_majlinger2",
+      "name": "Bright - woman 2",
+      "detail": "Woman, accent unverified",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "Hungarian",
+        "verified": false
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "diana_majlinger2"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/diana_majlinger2.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10.76,
+        "bytes": 358262
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/donald_malone",
+      "name": "Deep - US man",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "donald_malone"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/donald_malone.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 11.64,
+        "bytes": 401920
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/douglas_harlon",
+      "name": "Warm, calm - US man",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "warm",
+        "calm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "douglas_harlon"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/douglas_harlon.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 9.2,
+        "bytes": 316331
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/dullstar",
+      "name": "Bright - US man 2",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "dullstar"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/dullstar.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 7.755,
+        "bytes": 249480
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/dvoice",
+      "name": "Bright, calm - US man",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "calm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "dvoice"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/dvoice.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 9.4,
+        "bytes": 300727
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/elli",
+      "name": "Bright, lively - woman",
+      "detail": "Woman, accent unverified",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "Austrian",
+        "verified": false
+      },
+      "tone_tags": [
+        "bright",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "elli"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/elli.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 6.54,
+        "bytes": 226296
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/emily_anderson",
+      "name": "Bright - US woman 6",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "emily_anderson"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/emily_anderson.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 9.509,
+        "bytes": 301206
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/emily_cripps",
+      "name": "Deep, clear - UK woman",
+      "detail": "Woman, United Kingdom",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "clear"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "emily_cripps"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/emily_cripps.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.742,
+        "bytes": 300089
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/emily_cripps2",
+      "name": "Deep, lively - UK woman 2",
+      "detail": "Woman, United Kingdom",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "emily_cripps2"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/emily_cripps2.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.301,
+        "bytes": 288636
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/ernst_pattynama",
+      "name": "Bright - man",
+      "detail": "Man, accent unverified",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "English",
+        "verified": false
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "ernst_pattynama"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/ernst_pattynama.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 7.24,
+        "bytes": 247923
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/ernst_pattynama2",
+      "name": "Bright, lively - man 2",
+      "detail": "Man, accent unverified",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "Dutch",
+        "verified": false
+      },
+      "tone_tags": [
+        "bright",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "ernst_pattynama2"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/ernst_pattynama2.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 11.44,
+        "bytes": 388276
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/ezwa",
+      "name": "Deep, warm - woman",
+      "detail": "Woman, accent unverified",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "French",
+        "verified": false
+      },
+      "tone_tags": [
+        "deep",
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "ezwa"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/ezwa.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 7.291,
+        "bytes": 234249
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/george_fairchild",
+      "name": "Deep, warm - US man 4",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "george_fairchild"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/george_fairchild.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.76,
+        "bytes": 264080
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/graeme_dunlop",
+      "name": "Bright - man 2",
+      "detail": "Man, accent unverified",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "Australian",
+        "verified": false
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "graeme_dunlop"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/graeme_dunlop.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.08,
+        "bytes": 232590
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/greasyplastic-whisper",
+      "name": "Bright - US voice",
+      "detail": "Voice, United States",
+      "gender": "neutral",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "greasyplastic-whisper"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/greasyplastic-whisper.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 13.429,
+        "bytes": 424405
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/greg_giordano",
+      "name": "Bright, lively - US man 3",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "greg_giordano"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/greg_giordano.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 11.92,
+        "bytes": 374776
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/greg_golding",
+      "name": "Warm, lively - US man 3",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "warm",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "greg_golding"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/greg_golding.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 9.76,
+        "bytes": 298055
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/ian_skillen",
+      "name": "Deep - UK man",
+      "detail": "Man, United Kingdom",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "ian_skillen"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/ian_skillen.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 6.316,
+        "bytes": 176158
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/j_m_smallheer",
+      "name": "Lively - US woman",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "j_m_smallheer"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/j_m_smallheer.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 9.4,
+        "bytes": 304615
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/j_rebecca_franklin",
+      "name": "Bright, calm - US woman",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "calm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "j_rebecca_franklin"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/j_rebecca_franklin.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10.08,
+        "bytes": 350325
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/jared_hess",
+      "name": "Deep - US man 2",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "jared_hess"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/jared_hess.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 7.8,
+        "bytes": 240919
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/jason_mayoff",
+      "name": "Lively - US man 3",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "jason_mayoff"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/jason_mayoff.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10,
+        "bytes": 364642
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/jason_mills",
+      "name": "Bright, lively - UK man 2",
+      "detail": "Man, United Kingdom",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "jason_mills"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/jason_mills.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.905,
+        "bytes": 277854
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/jason_x",
+      "name": "Bright - US man 3",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "jason_x"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/jason_x.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 9.8,
+        "bytes": 328907
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/jeanni_hall",
+      "name": "Warm - US woman 3",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "jeanni_hall"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/jeanni_hall.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.22,
+        "bytes": 271617
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/jessi",
+      "name": "Bright - woman 3",
+      "detail": "Woman, accent unverified",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "German",
+        "verified": false
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "jessi"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/jessi.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.506,
+        "bytes": 287170
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/jodi_krangle",
+      "name": "Deep - US woman",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "jodi_krangle"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/jodi_krangle.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.533,
+        "bytes": 316617
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/jodi_krangle-expressive",
+      "name": "Bright, clear - US woman",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "clear"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "jodi_krangle-expressive"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/jodi_krangle-expressive.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.417,
+        "bytes": 345257
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/jodi_krangle2",
+      "name": "Deep, lively - US woman 2",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "jodi_krangle2"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/jodi_krangle2.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.464,
+        "bytes": 309448
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/jolie_odell",
+      "name": "Bright, lively - US woman 3",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "jolie_odell"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/jolie_odell.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10,
+        "bytes": 349355
+      },
+      "render": {
+        "kind": "clip"
+      },
+      "recommended": true
+    },
+    {
+      "id": "voice-zero/joy_easton",
+      "name": "Warm - US woman 4",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "joy_easton"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/joy_easton.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 7.84,
+        "bytes": 285917
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/julia_niedermaier",
+      "name": "Bright, lively - woman 2",
+      "detail": "Woman, accent unverified",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "Austrian",
+        "verified": false
+      },
+      "tone_tags": [
+        "bright",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "julia_niedermaier"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/julia_niedermaier.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 9.622,
+        "bytes": 312091
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/julie_vw",
+      "name": "Bright, lively - woman 3",
+      "detail": "Woman, accent unverified",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "Flemish",
+        "verified": false
+      },
+      "tone_tags": [
+        "bright",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "julie_vw"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/julie_vw.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 7.783,
+        "bytes": 238023
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/kara_shallenberg",
+      "name": "Warm, calm - US woman",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "warm",
+        "calm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "kara_shallenberg"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/kara_shallenberg.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 7,
+        "bytes": 276537
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/karen_savage",
+      "name": "Bright, lively - US woman 4",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "karen_savage"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/karen_savage.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.533,
+        "bytes": 318313
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/karen_savage2",
+      "name": "Warm - woman",
+      "detail": "Woman, accent unverified",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": false
+      },
+      "tone_tags": [
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "karen_savage2"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/karen_savage2.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 9.04,
+        "bytes": 327060
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/kathryn_louise",
+      "name": "Deep, warm, calm - US woman 2",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "warm",
+        "calm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "kathryn_louise"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/kathryn_louise.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 9.76,
+        "bytes": 291346
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/kent_f",
+      "name": "Deep, warm - US man 5",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "kent_f"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/kent_f.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.76,
+        "bytes": 300701
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/kris_moore",
+      "name": "Deep - woman 2",
+      "detail": "Woman, accent unverified",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "Australian",
+        "verified": false
+      },
+      "tone_tags": [
+        "deep"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "kris_moore"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/kris_moore.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.617,
+        "bytes": 290346
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/kristen_mcquillin",
+      "name": "Deep, warm - US woman",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "kristen_mcquillin"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/kristen_mcquillin.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.022,
+        "bytes": 249754
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/kristin_barkhurst",
+      "name": "Warm - US woman 5",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "kristin_barkhurst"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/kristin_barkhurst.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10.124,
+        "bytes": 350805
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/kristin_hughes",
+      "name": "Warm, lively - US woman",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "warm",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "kristin_hughes"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/kristin_hughes.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.719,
+        "bytes": 321335
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/kristin_hughes-angry",
+      "name": "Deep, clear - US woman 2",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "clear"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "kristin_hughes-angry"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/kristin_hughes-angry.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 9.718,
+        "bytes": 372712
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/kristin_hughes-expressive",
+      "name": "Deep - US woman 2",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "kristin_hughes-expressive"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/kristin_hughes-expressive.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.684,
+        "bytes": 310888
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/kristin_hughes-poetic",
+      "name": "Bright, clear, calm - US man",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "clear",
+        "calm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "kristin_hughes-poetic"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/kristin_hughes-poetic.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 6.034,
+        "bytes": 213388
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/kristin_hughes-sad",
+      "name": "Bright, clear, calm - US man 2",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "clear",
+        "calm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "kristin_hughes-sad"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/kristin_hughes-sad.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 6.873,
+        "bytes": 269088
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/kumarei",
+      "name": "Bright - US man 4",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "kumarei"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/kumarei.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 9.88,
+        "bytes": 288168
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/kyle_donelan",
+      "name": "Warm - US man 4",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "kyle_donelan"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/kyle_donelan.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.336,
+        "bytes": 238342
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/larry_wilson",
+      "name": "Bright - US man 5",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "larry_wilson"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/larry_wilson.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 11.784,
+        "bytes": 403220
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/lars_rolander",
+      "name": "Deep - man",
+      "detail": "Man, accent unverified",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "Swedish",
+        "verified": false
+      },
+      "tone_tags": [
+        "deep"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "lars_rolander"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/lars_rolander.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10.844,
+        "bytes": 323333
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/laura_caldwell",
+      "name": "Deep, clear - US woman 3",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "clear"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "laura_caldwell"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/laura_caldwell.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.64,
+        "bytes": 324924
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/laurie_anne_walden",
+      "name": "Deep, warm, lively - US woman",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "warm",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "laurie_anne_walden"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/laurie_anne_walden.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 5.945,
+        "bytes": 202972
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/lily_took",
+      "name": "Bright, clear - US woman 2",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "clear"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "lily_took"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/lily_took.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10.04,
+        "bytes": 359019
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/linda_jenner",
+      "name": "Bright, calm - woman",
+      "detail": "Woman, accent unverified",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "Australian",
+        "verified": false
+      },
+      "tone_tags": [
+        "bright",
+        "calm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "linda_jenner"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/linda_jenner.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10.369,
+        "bytes": 341799
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/linda_johnson",
+      "name": "Bright, calm - US woman 2",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "calm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "linda_johnson"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/linda_johnson.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 9.44,
+        "bytes": 313644
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/lizzie_driver",
+      "name": "Bright - UK woman 2",
+      "detail": "Woman, United Kingdom",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "lizzie_driver"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/lizzie_driver.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 11.92,
+        "bytes": 408745
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/lucy_burgoyne",
+      "name": "Bright - man 3",
+      "detail": "Man, accent unverified",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "Australian",
+        "verified": false
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "lucy_burgoyne"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/lucy_burgoyne.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.8,
+        "bytes": 289729
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/magdalena",
+      "name": "Deep, lively - woman 2",
+      "detail": "Woman, accent unverified",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "Australian",
+        "verified": false
+      },
+      "tone_tags": [
+        "deep",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "magdalena"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/magdalena.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 6.44,
+        "bytes": 229643
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/maria_kasper",
+      "name": "Bright - US woman 7",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "maria_kasper"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/maria_kasper.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10.757,
+        "bytes": 334593
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/maria_kasper2",
+      "name": "Warm - US woman 6",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "maria_kasper2"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/maria_kasper2.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 7.442,
+        "bytes": 248709
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/marianne_coleman-hipkins",
+      "name": "Warm, lively - woman 2",
+      "detail": "Woman, accent unverified",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "New Zealand",
+        "verified": false
+      },
+      "tone_tags": [
+        "warm",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "marianne_coleman-hipkins"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/marianne_coleman-hipkins.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 7.494,
+        "bytes": 257835
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/mark_f_smith",
+      "name": "Deep - US man 3",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "mark_f_smith"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/mark_f_smith.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.87,
+        "bytes": 277871
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/mark_nelson",
+      "name": "Warm - US man 5",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "mark_nelson"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/mark_nelson.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.499,
+        "bytes": 283401
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/matt_wills",
+      "name": "Deep, warm - US man 6",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "matt_wills"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/matt_wills.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 9.56,
+        "bytes": 313648
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/may_low",
+      "name": "Bright, lively - woman 4",
+      "detail": "Woman, accent unverified",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "Australian",
+        "verified": false
+      },
+      "tone_tags": [
+        "bright",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "may_low"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/may_low.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 6.331,
+        "bytes": 231810
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/melora",
+      "name": "Deep, warm, lively - US woman 2",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "warm",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "melora"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/melora.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.24,
+        "bytes": 278294
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/mezzogal",
+      "name": "Lively - woman",
+      "detail": "Woman, accent unverified",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "Chinese",
+        "verified": false
+      },
+      "tone_tags": [
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "mezzogal"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/mezzogal.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 6.92,
+        "bytes": 257789
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/mike_pelton",
+      "name": "Bright, lively - US man 4",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "mike_pelton"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/mike_pelton.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.916,
+        "bytes": 273539
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/mil_nicholson",
+      "name": "Bright - man 4",
+      "detail": "Man, accent unverified",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": false
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "mil_nicholson"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/mil_nicholson.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10.8,
+        "bytes": 321212
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/miranda_stinson",
+      "name": "Calm - US woman",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "calm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "miranda_stinson"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/miranda_stinson.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10.04,
+        "bytes": 343614
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/nancy_roberts",
+      "name": "Deep, warm - US woman 2",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "nancy_roberts"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/nancy_roberts.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10.6,
+        "bytes": 371755
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/nicholas_james_bridgewater",
+      "name": "Bright - man 5",
+      "detail": "Man, accent unverified",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": false
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "nicholas_james_bridgewater"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/nicholas_james_bridgewater.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 16.466,
+        "bytes": 486538
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/padraig_o'hiceadha",
+      "name": "Bright, clear - UK man",
+      "detail": "Man, United Kingdom",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "clear"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "padraig_o'hiceadha"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/padraig_o'hiceadha.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 6.095,
+        "bytes": 199964
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/padraig_o'hiceadha-lyrical",
+      "name": "Bright - UK man",
+      "detail": "Man, United Kingdom",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "padraig_o'hiceadha-lyrical"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/padraig_o'hiceadha-lyrical.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.196,
+        "bytes": 276639
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/padraig_o'hiceadha2",
+      "name": "Bright, clear - UK man 2",
+      "detail": "Man, United Kingdom",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "clear"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "padraig_o'hiceadha2"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/padraig_o'hiceadha2.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 6.676,
+        "bytes": 225295
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/pam_castille",
+      "name": "Bright, lively - US man 5",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "pam_castille"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/pam_castille.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 12.04,
+        "bytes": 403611
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/perry_clayton",
+      "name": "Bright - US man 6",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "perry_clayton"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/perry_clayton.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 7.674,
+        "bytes": 231409
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/peter_bishop",
+      "name": "Deep, lively - UK man 2",
+      "detail": "Man, United Kingdom",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "peter_bishop"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/peter_bishop.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.115,
+        "bytes": 274999
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/peter_yearsley",
+      "name": "Deep, lively - UK man 3",
+      "detail": "Man, United Kingdom",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "peter_yearsley"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/peter_yearsley.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 5.945,
+        "bytes": 195717
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/phil_chenevert",
+      "name": "Deep, lively - US man",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "phil_chenevert"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/phil_chenevert.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 9.137,
+        "bytes": 296237
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/philippa",
+      "name": "Lively - UK woman",
+      "detail": "Woman, United Kingdom",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "philippa"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/philippa.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10.04,
+        "bytes": 347764
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/phillip_dyer",
+      "name": "Deep, warm - US man 7",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "phillip_dyer"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/phillip_dyer.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.8,
+        "bytes": 261953
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/rachael_nowotny",
+      "name": "Deep, lively - UK woman 3",
+      "detail": "Woman, United Kingdom",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "rachael_nowotny"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/rachael_nowotny.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10.612,
+        "bytes": 347662
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/rachael_nowotny2",
+      "name": "Warm - UK woman",
+      "detail": "Woman, United Kingdom",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "rachael_nowotny2"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/rachael_nowotny2.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 6.722,
+        "bytes": 219278
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/rachel",
+      "name": "Bright, clear - US woman 3",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "clear"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "rachel"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/rachel.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10.08,
+        "bytes": 326310
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/rachel_lintern",
+      "name": "Bright - UK woman 3",
+      "detail": "Woman, United Kingdom",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "rachel_lintern"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/rachel_lintern.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 12.52,
+        "bytes": 429977
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/rebecca_braunert-plunkett",
+      "name": "Bright - woman 4",
+      "detail": "Woman, accent unverified",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "German/Mixed bag",
+        "verified": false
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "rebecca_braunert-plunkett"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/rebecca_braunert-plunkett.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 12.27,
+        "bytes": 397321
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/reeses118",
+      "name": "Calm - US woman 2",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "calm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "reeses118"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/reeses118.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10,
+        "bytes": 333587
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/rob_smith",
+      "name": "Deep, warm - US man 8",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "rob_smith"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/rob_smith.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 9.52,
+        "bytes": 323961
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/robert_garrison",
+      "name": "Deep, warm, calm - US man",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "warm",
+        "calm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "robert_garrison"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/robert_garrison.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10.6,
+        "bytes": 321471
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/robert_middleton",
+      "name": "Deep, calm - US man 2",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "calm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "robert_middleton"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/robert_middleton.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 11.2,
+        "bytes": 357096
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/rosslyn_carlyle",
+      "name": "Bright, lively - UK woman",
+      "detail": "Woman, United Kingdom",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "rosslyn_carlyle"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/rosslyn_carlyle.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 6.641,
+        "bytes": 196530
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/ruth_golding",
+      "name": "Deep - UK woman",
+      "detail": "Woman, United Kingdom",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "ruth_golding"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/ruth_golding.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.36,
+        "bytes": 295300
+      },
+      "render": {
+        "kind": "clip"
+      },
+      "recommended": true
+    },
+    {
+      "id": "voice-zero/ryan_bradburn",
+      "name": "Bright - US man 7",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "ryan_bradburn"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/ryan_bradburn.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 11.957,
+        "bytes": 392338
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/sarah_holtz",
+      "name": "Bright - US woman 8",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "sarah_holtz"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/sarah_holtz.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10.791,
+        "bytes": 360627
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/sean_daeley",
+      "name": "Bright - US man 8",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "sean_daeley"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/sean_daeley.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10.525,
+        "bytes": 341882
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/sean_michael_hogan",
+      "name": "Deep, calm - US man 3",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "calm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "sean_michael_hogan"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/sean_michael_hogan.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 6.554,
+        "bytes": 221617
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/semantic_nuance",
+      "name": "Deep - woman 3",
+      "detail": "Woman, accent unverified",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "Chinese",
+        "verified": false
+      },
+      "tone_tags": [
+        "deep"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "semantic_nuance"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/semantic_nuance.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 7.851,
+        "bytes": 262390
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/simon_evers",
+      "name": "Bright, lively - UK man 3",
+      "detail": "Man, United Kingdom",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "simon_evers"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/simon_evers.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10.534,
+        "bytes": 308894
+      },
+      "render": {
+        "kind": "clip"
+      },
+      "recommended": true
+    },
+    {
+      "id": "voice-zero/sonja",
+      "name": "Bright - woman 5",
+      "detail": "Woman, accent unverified",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "German",
+        "verified": false
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "sonja"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/sonja.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 7.007,
+        "bytes": 275018
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/stephanie_dupal-demartin",
+      "name": "Bright, clear, lively - US man",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "clear",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "stephanie_dupal-demartin"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/stephanie_dupal-demartin.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10.24,
+        "bytes": 360187
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/stepheather",
+      "name": "Bright, lively - US woman 5",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "stepheather"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/stepheather.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.081,
+        "bytes": 279918
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/steve_c",
+      "name": "Bright, clear - UK man 3",
+      "detail": "Man, United Kingdom",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "clear"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "steve_c"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/steve_c.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 7.024,
+        "bytes": 222479
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/steve_jackson",
+      "name": "Warm - US man 6",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "steve_jackson"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/steve_jackson.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.4,
+        "bytes": 286111
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/steve_lawrence",
+      "name": "Deep, warm, lively - UK man 2",
+      "detail": "Man, United Kingdom",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "warm",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "steve_lawrence"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/steve_lawrence.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 9.774,
+        "bytes": 292623
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/stuart_bell",
+      "name": "Bright - UK man 2",
+      "detail": "Man, United Kingdom",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "accent": {
+        "label": "British",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "stuart_bell"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/stuart_bell.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.454,
+        "bytes": 246118
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/tamurile",
+      "name": "Bright, lively - US man 6",
+      "detail": "Man, United States",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "tamurile"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/tamurile.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.44,
+        "bytes": 323795
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/timothy_ferguson",
+      "name": "Bright, lively - man 3",
+      "detail": "Man, accent unverified",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "Australian",
+        "verified": false
+      },
+      "tone_tags": [
+        "bright",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "timothy_ferguson"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/timothy_ferguson.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 6.969,
+        "bytes": 256326
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/tony_pettit",
+      "name": "Deep - man 2",
+      "detail": "Man, accent unverified",
+      "gender": "man",
+      "language": "en",
+      "language_name": "English",
+      "country": null,
+      "country_name": null,
+      "accent": {
+        "label": "Australian",
+        "verified": false
+      },
+      "tone_tags": [
+        "deep"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "tony_pettit"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/tony_pettit.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.92,
+        "bytes": 289185
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/tricia_g",
+      "name": "Bright, lively - US woman 6",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "bright",
+        "lively"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "tricia_g"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/tricia_g.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 6.792,
+        "bytes": 247835
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/tricia_g2",
+      "name": "Warm - US woman 7",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "tricia_g2"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/tricia_g2.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 8.336,
+        "bytes": 288385
+      },
+      "render": {
+        "kind": "clip"
+      }
+    },
+    {
+      "id": "voice-zero/voicebynatalie",
+      "name": "Deep, warm - US woman 3",
+      "detail": "Woman, United States",
+      "gender": "woman",
+      "language": "en",
+      "language_name": "English",
+      "country": "US",
+      "country_name": "United States",
+      "accent": {
+        "label": "American",
+        "verified": true
+      },
+      "tone_tags": [
+        "deep",
+        "warm"
+      ],
+      "source": {
+        "id": "voice-zero",
+        "corpus": "Voice-Zero, volunteer readers from LibriVox",
+        "speaker_id": "voicebynatalie"
+      },
+      "licence": "CC0-1.0",
+      "attribution": "Voice-Zero clips of LibriVox volunteer readers (github.com/OwenTyme/voice-zero), released as CC0 1.0 public domain. No credit is required; it is given here anyway.",
+      "clip": {
+        "address": "clips/voicebynatalie.flac",
+        "media_type": "audio/flac",
+        "duration_seconds": 10,
+        "bytes": 335053
+      },
+      "render": {
+        "kind": "clip"
+      }
+    }
+  ]
+}
