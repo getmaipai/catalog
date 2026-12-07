@@ -54,6 +54,13 @@ writes them, `build-index --release` signs with them and refuses a mismatch).
 A hub pins both public keys (`keys/root-1.public.pem`, `keys/root-2.public.pem`)
 as `trust.rootPublicKeysPem`. Key loss: sign a new root with the surviving key.
 
+First release: tag `v0.1.0` (15 packages, including `voice-library`), index files
+as release assets at `https://github.com/getmaipai/catalog/releases/download/v0.1.0`.
+Cut with `bun run build-index -- <out> --release` from a clean checkout, then
+`gh release create`. Install on a hub: `POST /api/store/installs/voices_voice-library`
+style call with `source: {kind: "url", baseUrl: <that URL>}`, `targetPath:
+"voices/voice-library/0.1.0"` and both public keys in `trust.rootPublicKeysPem`.
+
 ## The one PR carve-out
 
 This is the only repo in the org that accepts pull requests, gated on the
