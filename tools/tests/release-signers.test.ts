@@ -1,5 +1,5 @@
 import { describe, expect, test, beforeEach, afterEach } from "bun:test";
-import { chmodSync, mkdtempSync, readFileSync, rmSync, writeFileSync, existsSync } from "node:fs";
+import { chmodSync, mkdtempSync, readFileSync, rmSync, writeFileSync, readdirSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { generateKeyPairSync } from "node:crypto";
@@ -71,7 +71,7 @@ describe("release signers", () => {
     const loaded = loadReleaseSigners(keys);
     expect(loaded.primary.privateKeyPath).toBe("keychain:maipai-release-signing-key");
     expect(loaded.secondary.privateKeyPath).toBe("keychain:maipai-catalog-signer-2");
-    expect(existsSync(join(keys, "root-1.private.pem"))).toBe(false);
+    expect(readdirSync(keys).sort()).toEqual(["root-1.public.pem", "root-2.public.pem", "signers.json"]);
   });
 
   test("load refuses a public key that does not match the Keychain key", () => {
