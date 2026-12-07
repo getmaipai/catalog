@@ -14,6 +14,7 @@ The catalog's own tooling, run by `scripts/check.sh` and by CI, uses one rule se
 | `lint.ts` | Validates package manifests and recipes against the schema and checks the bronze package requirements. | library |
 | `pack.ts` | Packs a package directory into a deterministic gzipped tarball and computes its SHA-256 digest. | `bun run pack` |
 | `permission-diff.ts` | Compares package permissions and privacy data between catalog revisions. | `bun run permission-diff` (add `--json` for one JSON document) |
+| `release-signers.ts` | Loads the two real catalog root signers (private keys in the Keychain, public keys in `keys/`). | `bun run src/release-signers.ts init`; `bun run build-index -- <out> --release` |
 | `scorecard.ts` | Reads a package quality scale and reports the bronze, silver, and gold criteria it meets. | library |
 | `sign.ts` | Generates Ed25519 keypairs and signs or verifies data with native `node:crypto`. | library |
 | `vendoring.ts` | Scans source trees for vendored code and ownership or minification markers. | library |

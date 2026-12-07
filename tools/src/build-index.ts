@@ -15,6 +15,7 @@ import { generateKeyPair, type KeyPairFiles } from "./sign";
 import { packPackage } from "./pack";
 import { buildRoot, buildTargets, buildTimestamp, writeEnvelope, type TargetEntry, type SignerKey } from "./index-builder";
 import { findPackages } from "./check";
+import { loadReleaseSigners } from "./release-signers";
 
 export interface PackageToIndex {
   /** The package's own directory on disk. */
@@ -209,18 +210,24 @@ export function packagesToIndex(repoRoot: string): PackageToIndex[] {
   });
 }
 
-// CLI: `bun run build-index -- <outDir> [keysDir]`. Indexes every package
-// in this repo (the same set `bun run check` just cleared) - a caller
-// building only a subset (home's own refresh script, D-owned ids only)
-// calls buildIndex()/packagesToIndex() directly instead.
+// CLI: `bun run build-index -- <outDir> [keysDir]` (local dev keys) or
+// `bun run build-index -- <outDir> --release` (the real signers from the
+// Keychain, public keys in `keys/`). Indexes every package in this repo (the
+// same set `bun run check` just cleared) - a caller building only a subset
+// (home's own refresh script, D-owned ids only) calls buildIndex()/
+// packagesToIndex() directly instead.
 if (import.meta.main) {
-  const [outDir, keysDir] = process.argv.slice(2);
+  const args = process.argv.slice(2);
+  const release = args.includes("--release");
+  const [outDir, keysDir] = args.filter((a) => a !== "--release");
   if (!outDir) {
-    console.error("usage: bun run build-index -- <outDir> [keysDir]");
+    console.error("usage: bun run build-index -- <outDir> [keysDir | --release]");
     process.exit(1);
   }
   const repoRoot = join(import.meta.dir, "..", "..");
-  const signers = ensureDevSigners(keysDir ?? join(homedir(), ".config", "maipai", "catalog-dev-signing"));
+  const signers = release
+    ? loadReleaseSigners(join(repoRoot, "keys"))
+    : ensureDevSigners(keysDir ?? join(homedir(), ".config", "maipai", "catalog-dev-signing"));
   const built = await buildIndex(packagesToIndex(repoRoot), outDir, signers);
   console.log(`built index at ${built.outDir}: ${Object.keys(built.tarballs).length} package(s)`);
 }

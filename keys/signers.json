@@ -1,0 +1,16 @@
+{
+  "signers": [
+    {
+      "id": "root-1",
+      "keychain": "maipai-release-signing-key",
+      "public": "root-1.public.pem",
+      "keyid": "60a56c8941f9e6498f1f259995aaae53264a8e6cf0cb57a47171c6218bd637a5"
+    },
+    {
+      "id": "root-2",
+      "keychain": "maipai-catalog-signer-2",
+      "public": "root-2.public.pem",
+      "keyid": "a31f5cfb7184b2c3549842fdcc57f3b924264b558b020bed00412bd4fc83ce3a"
+    }
+  ]
+}

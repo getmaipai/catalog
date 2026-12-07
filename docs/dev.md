@@ -35,6 +35,25 @@ CONTRIBUTING.md
 As of this seed, the directories exist and are empty; see "Step 0 status"
 below for what has landed since.
 
+## Root keys (decision 2026-12-07)
+
+The catalog root has two Ed25519 signers, either of which satisfies a role
+(threshold 1). Root signer 1 is the release signing key already held in the
+Mac Studio Keychain (item `maipai-release-signing-key`, the key bot's firmware
+manifest uses). Root signer 2 was generated on the Studio and lives in the
+Keychain item `maipai-catalog-signer-2`. Private halves never leave the
+Keychain: `sign.ts` reads `keychain:<service>` into memory for one signature.
+Public keys and key ids are in `keys/` (`bun run src/release-signers.ts init`
+writes them, `build-index --release` signs with them and refuses a mismatch).
+
+| Signer | Key id (sha256 of the SPKI) |
+|---|---|
+| root-1 (release key) | `60a56c8941f9e6498f1f259995aaae53264a8e6cf0cb57a47171c6218bd637a5` |
+| root-2 | `a31f5cfb7184b2c3549842fdcc57f3b924264b558b020bed00412bd4fc83ce3a` |
+
+A hub pins both public keys (`keys/root-1.public.pem`, `keys/root-2.public.pem`)
+as `trust.rootPublicKeysPem`. Key loss: sign a new root with the surviving key.
+
 ## The one PR carve-out
 
 This is the only repo in the org that accepts pull requests, gated on the
@@ -64,8 +83,8 @@ The model index is now sourced from the Stack's eight shipped pins and published
 - [x] The TUF-shaped signed index (`root`, `targets`, `timestamp`, each
       with a monotonic `version`): built. `bun run build-index` (in
       `tools/`) packs, signs, and indexes every package in the repo with
-      a local dev keypair. The real maintainer release key (offline,
-      Jesse's own future call) is still open.
+      a local dev keypair, or with the real signers via `--release`
+      (root-key decision, below).
 - [x] The public CI workflow (`.github/workflows/check.yml`): tag- and
       PR-triggered, checks out the pinned `std-v0.2.0` standards ref and
       runs `scripts/check.sh` (session-d-packages-and-store.md step 6).

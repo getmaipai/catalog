@@ -17,6 +17,7 @@ import {
   type KeyObject,
 } from "node:crypto";
 import { readFileSync, writeFileSync } from "node:fs";
+import { execFileSync } from "node:child_process";
 
 export interface KeyPairFiles {
   privateKeyPath: string;
@@ -52,7 +53,7 @@ export function keyId(publicKeyPem: string): string {
  * algorithm to name, unlike RSA/ECDSA), so `sign(null, ...)` is correct
  * here, not a placeholder for "figure out the hash later." */
 export function signBytes(data: Buffer, privateKeyPath: string): string {
-  const privateKey: KeyObject = createPrivateKey(readFileSync(privateKeyPath, "utf-8"));
+  const privateKey: KeyObject = createPrivateKey(readPrivateKeyPem(privateKeyPath));
   return cryptoSign(null, data, privateKey).toString("base64");
 }
 
@@ -70,4 +71,68 @@ export function verifyBytes(data: Buffer, signatureBase64: string, publicKeyPem:
     // not throwing, for every malformed-input shape it tries.
     return false;
   }
+}
+
+// Release keys live in the macOS Keychain, never in a file in a repo. A
+// private key "path" of the form `keychain:<service>` names a Keychain item
+// holding the key PEM (stored hex-encoded, the convention bot's
+// signing-key.sh reads, so a multi-line PEM survives `security -w`). The key
+// is read into memory for one signature and never written to disk, put on a
+// command line or logged. MAIPAI_SECURITY_BIN swaps the `security` binary
+// (tests only).
+const KEYCHAIN_PREFIX = "keychain:";
+
+function securityBin(): string {
+  return process.env.MAIPAI_SECURITY_BIN ?? "security";
+}
+
+export function isKeychainSpec(spec: string): boolean {
+  return spec.startsWith(KEYCHAIN_PREFIX);
+}
+
+/** The private key PEM for a file path or a `keychain:<service>` spec. */
+export function readPrivateKeyPem(spec: string): string {
+  if (!isKeychainSpec(spec)) return readFileSync(spec, "utf-8");
+  const service = spec.slice(KEYCHAIN_PREFIX.length);
+  if (service === "") throw new Error("Keychain key name is empty: use keychain:<service>.");
+  let raw: string;
+  try {
+    raw = execFileSync(securityBin(), ["find-generic-password", "-s", service, "-w"], {
+      encoding: "utf-8",
+      stdio: ["ignore", "pipe", "ignore"],
+    }).trim();
+  } catch {
+    throw new Error(`Could not read signing key "${service}" from the Keychain: unlock the login keychain or check the item name, then run again.`);
+  }
+  const pem = /^[0-9a-fA-F]+$/.test(raw) ? Buffer.from(raw, "hex").toString("utf-8") : raw;
+  if (!pem.startsWith("-----BEGIN")) throw new Error(`Keychain item "${service}" does not hold a private key PEM.`);
+  return pem;
+}
+
+/** The public key PEM that belongs to a private key (file path or keychain spec). */
+export function publicKeyPemOf(privateKeySpec: string): string {
+  return createPublicKey(createPrivateKey(readPrivateKeyPem(privateKeySpec))).export({ type: "spki", format: "pem" }).toString();
+}
+
+/** Generates an Ed25519 keypair, stores the private half in the Keychain
+ * under `service` (hex-encoded PEM, fed to `security -i` on stdin so it never
+ * appears in a process argument list) and returns only the PUBLIC PEM. Refuses
+ * to overwrite an existing item. */
+export function generateKeychainKey(service: string, account = "maipai"): string {
+  const exists = (() => {
+    try {
+      execFileSync(securityBin(), ["find-generic-password", "-s", service], { stdio: "ignore" });
+      return true;
+    } catch {
+      return false;
+    }
+  })();
+  if (exists) throw new Error(`Keychain item "${service}" already exists; refusing to overwrite a signing key.`);
+  const { publicKey, privateKey } = generateKeyPairSync("ed25519");
+  const hex = Buffer.from(privateKey.export({ type: "pkcs8", format: "pem" }).toString()).toString("hex");
+  execFileSync(securityBin(), ["-i"], {
+    input: `add-generic-password -s ${service} -a ${account} -w ${hex}\n`,
+    stdio: ["pipe", "ignore", "ignore"],
+  });
+  return publicKey.export({ type: "spki", format: "pem" }).toString();
 }
