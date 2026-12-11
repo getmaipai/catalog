@@ -81,7 +81,7 @@ if [ "$MODE" != docs ]; then
 fi
 
 STANDARDS_REPO="${MAIPAI_STANDARDS_DIR:-../.github}"
-STD_TAG="std-v0.3.3"
+STD_TAG="std-v0.4.3"
 if [ ! -x "$STANDARDS_REPO/standards/bin/ensure-tag.sh" ]; then
   echo "getmaipai/.github is missing at $STANDARDS_REPO or older than $STD_TAG (set MAIPAI_STANDARDS_DIR to a checkout that has standards/bin/ensure-tag.sh)"
   exit 1
