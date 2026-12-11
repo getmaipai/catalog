@@ -99,16 +99,16 @@ jobs:
 
       # scripts/check.sh's own standards-core step needs a sibling
       # ../.github checkout (MAIPAI_STANDARDS_DIR), the identical layout
-      # a contributor's own machine has. Pinned to std-v0.2.0 (the exact
+      # a contributor's own machine has. Pinned to std-v0.4.3 (the exact
       # tag this repo's docs/dev.md and every other getmaipai repo
       # pin to), never .github's own main - CI must run the SAME
       # standards version a contributor tested against locally, not
       # whatever landed on .github's main after they last pulled it.
-      - name: Check out @maipai/standards (std-v0.2.0)
+      - name: Check out @maipai/standards (std-v0.4.3)
         uses: actions/checkout@v4
         with:
           repository: getmaipai/.github
-          ref: std-v0.2.0
+          ref: std-v0.4.3
           path: .github-standards
 
       # tools/package.json pins @maipai/spec as
@@ -266,13 +266,13 @@ jobs:
       # same as scripts/check.sh) - this job never checked that out
       # either, found live (PR 2's run: ENOENT on privacy-row.schema.json
       # under a nonexistent .github/standards/schemas). Pinned to
-      # std-v0.2.0, matching the check job above and every other repo's
+      # std-v0.4.3, matching the check job above and every other repo's
       # own pin.
-      - name: Check out @maipai/standards (std-v0.2.0)
+      - name: Check out @maipai/standards (std-v0.4.3)
         uses: actions/checkout@v4
         with:
           repository: getmaipai/.github
-          ref: std-v0.2.0
+          ref: std-v0.4.3
           path: .github-standards
 
       - name: Set up Bun
